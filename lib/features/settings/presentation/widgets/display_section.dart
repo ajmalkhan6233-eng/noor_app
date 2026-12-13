@@ -3,7 +3,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../../../../core/app_theme_controller.dart';
+import '../../../../core/app_theme_controller.dart' hide AppThemeModeOption;
 import '../../../../core/utils/semantics_helpers.dart';
 import '../../../../l10n/generated/app_localizations.dart';
 import '../../data/app_theme_mode.dart';

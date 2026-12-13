@@ -47,7 +47,7 @@
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
     <!-- Some OEMs (e.g., MIUI) may restore the app's SQLite database despite allowBackup="false"; see main.dart's startup guard. -->
     <application
-        android:label="noor"
+        android:label="Noor"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher"
         android:allowBackup="false"

@@ -18,8 +18,6 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../../../core/presentation/motion/fade_tab_switcher.dart';
-import '../../../core/presentation/widgets/cosmic_background.dart';
 import '../../azkar/presentation/azkar_screen.dart';
 import '../../more/presentation/more_screen.dart';
 import '../../prayer_times/logic/adhan_preview_cubit.dart';
@@ -118,8 +116,7 @@ class _HomeDashboardState extends State<HomeDashboard> {
           backgroundColor: context.colors.paper,
           body: Stack(
             children: [
-              const Positioned.fill(child: CosmicBackground()),
-              FadeTabSwitcher(index: _selectedIndex, children: screens),
+              IndexedStack(index: _selectedIndex, children: screens),
             ],
           ),
           // expanded defaults true, so the dock always shows labels for

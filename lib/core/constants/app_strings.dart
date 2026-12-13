@@ -9,7 +9,7 @@
 /// Static string constants for `noor`.
 abstract final class AppStrings {
   /// App display name.
-  static const String appName = 'noor';
+  static const String appName = 'Noor';
 
   /// Mandatory splash-screen invocation, in Arabic script — copied
   /// verbatim from assets/quran/tanzil-uthmani.txt line "1|1" (Tanzil
