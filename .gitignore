@@ -51,3 +51,6 @@ key.properties
 android/key.properties
 *.jks
 *.keystore
+
+# Local Freebuff entry file on Ajmal's PC (tracked copy: docs/rebuild/AGENTS.md)
+/AGENTS.md
