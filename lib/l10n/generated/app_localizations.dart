@@ -2962,6 +2962,60 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Couldn\'t open {appName} — is it installed?'**
   String couldNotOpenApp(String appName);
+
+  /// No description provided for @preAdhanReminderLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Pre-adhan reminder'**
+  String get preAdhanReminderLabel;
+
+  /// No description provided for @preAdhanReminderMinutesBefore.
+  ///
+  /// In en, this message translates to:
+  /// **'{m} minutes before'**
+  String preAdhanReminderMinutesBefore(int m);
+
+  /// No description provided for @backupPassphraseTitleChoose.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a backup passphrase'**
+  String get backupPassphraseTitleChoose;
+
+  /// No description provided for @backupPassphraseTitleEnter.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the backup passphrase'**
+  String get backupPassphraseTitleEnter;
+
+  /// No description provided for @backupPassphraseHint.
+  ///
+  /// In en, this message translates to:
+  /// **'You\'ll need this to restore the backup later — noor doesn\'t store it anywhere, so if it\'s lost, the backup can\'t be recovered.'**
+  String get backupPassphraseHint;
+
+  /// No description provided for @backupPassphraseLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Passphrase'**
+  String get backupPassphraseLabel;
+
+  /// No description provided for @backupPassphraseConfirmLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm passphrase'**
+  String get backupPassphraseConfirmLabel;
+
+  /// No description provided for @backupPassphraseTooShort.
+  ///
+  /// In en, this message translates to:
+  /// **'Use at least 6 characters.'**
+  String get backupPassphraseTooShort;
+
+  /// No description provided for @backupPassphraseMismatch.
+  ///
+  /// In en, this message translates to:
+  /// **'Passphrases don\'t match.'**
+  String get backupPassphraseMismatch;
 }
 
 class _AppLocalizationsDelegate

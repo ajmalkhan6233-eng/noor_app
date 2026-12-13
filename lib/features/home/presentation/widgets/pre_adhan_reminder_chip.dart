@@ -25,7 +25,8 @@ class PreAdhanReminderChip extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final label = on ? 'Reminder: $minutes min' : 'Pre-adhan reminder';
+    final l10n = AppLocalizations.of(context)!;
+    final label = on ? '${l10n.preAdhanReminderLabel}: $minutes min' : l10n.preAdhanReminderLabel;
     return PopupMenuButton<int>(
       // -1 means "off"; a real minute value both enables and sets it.
       onSelected: (value) {
@@ -42,7 +43,7 @@ class PreAdhanReminderChip extends StatelessWidget {
         for (final m in _minuteOptions)
           PopupMenuItem(
             value: m,
-            child: Text('$m minutes before', style: AppTypography.body(context.colors.ink)),
+            child: Text(l10n.preAdhanReminderMinutesBefore(m), style: AppTypography.body(context.colors.ink)),
           ),
         PopupMenuItem(
           value: -1,

@@ -1675,4 +1675,34 @@ class AppLocalizationsSi extends AppLocalizations {
   String couldNotOpenApp(String appName) {
     return 'Couldn\'t open $appName — is it installed?';
   }
+
+  @override
+  String get preAdhanReminderLabel => 'Pre-adhan reminder';
+
+  @override
+  String preAdhanReminderMinutesBefore(int m) {
+    return '$m minutes before';
+  }
+
+  @override
+  String get backupPassphraseTitleChoose => 'Choose a backup passphrase';
+
+  @override
+  String get backupPassphraseTitleEnter => 'Enter the backup passphrase';
+
+  @override
+  String get backupPassphraseHint =>
+      'You\'ll need this to restore the backup later — noor doesn\'t store it anywhere, so if it\'s lost, the backup can\'t be recovered.';
+
+  @override
+  String get backupPassphraseLabel => 'Passphrase';
+
+  @override
+  String get backupPassphraseConfirmLabel => 'Confirm passphrase';
+
+  @override
+  String get backupPassphraseTooShort => 'Use at least 6 characters.';
+
+  @override
+  String get backupPassphraseMismatch => 'Passphrases don\'t match.';
 }

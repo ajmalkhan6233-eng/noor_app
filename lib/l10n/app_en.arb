@@ -1,6 +1,5 @@
 {
   "@@locale": "en",
-
   "homeTab": "Home",
   "moreTab": "More",
   "quranTabLabel": "Al Quran",
@@ -8,18 +7,27 @@
   "settingsSemanticLabel": "Settings",
   "settingsHint": "Double tap to open Settings",
   "openItemHint": "Double tap to open {label}",
-  "@openItemHint": {"placeholders": {"label": {"type": "String"}}},
+  "@openItemHint": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
   "openHint": "Double tap to open",
   "comingSoonHint": "Double tap for details",
   "comingSoonMessage": "{feature} is being rebuilt and will be back soon.",
   "@comingSoonMessage": {
-    "placeholders": { "feature": { "type": "String" } }
+    "placeholders": {
+      "feature": {
+        "type": "String"
+      }
+    }
   },
   "cancelLabel": "Cancel",
   "saveLabel": "Save",
   "closeLabel": "Close",
   "closeDialogSemanticLabel": "Close dialog",
-
   "tasbihScreenTitle": "Tasbih",
   "tasbihCounterSemanticLabel": "Tasbih counter",
   "tasbihResetSemanticLabel": "Reset tasbih count",
@@ -30,9 +38,20 @@
   "dhikrSelectorSemanticLabel": "Dhikr to count",
   "currentlyCountingLabel": "Currently counting {dhikr}",
   "selectDhikrHint": "Double tap to count {dhikr} instead",
-  "@selectDhikrHint": {"placeholders": {"dhikr": {"type": "String"}}},
-  "@currentlyCountingLabel": {"placeholders": {"dhikr": {"type": "String"}}},
-
+  "@selectDhikrHint": {
+    "placeholders": {
+      "dhikr": {
+        "type": "String"
+      }
+    }
+  },
+  "@currentlyCountingLabel": {
+    "placeholders": {
+      "dhikr": {
+        "type": "String"
+      }
+    }
+  },
   "prayerTimesScreenTitle": "Prayer Times",
   "openMonthlyTimetableSemanticLabel": "Open monthly prayer timetable",
   "monthlyTimetableScreenTitle": "Monthly Timetable",
@@ -56,8 +75,13 @@
   "noneSelectedLabel": "None selected",
   "enterLocationPrompt": "Enter your location to see prayer times.",
   "activeCalculationSettingsLabel": "Active calculation settings: {text}",
-  "@activeCalculationSettingsLabel": {"placeholders": {"text": {"type": "String"}}},
-
+  "@activeCalculationSettingsLabel": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
   "qiblaScreenTitle": "Qibla",
   "qiblaNeedleSemanticLabel": "Qibla direction needle",
   "recentreCompassLabel": "Recentre compass",
@@ -68,23 +92,58 @@
   "qiblaAlignedPillLabel": "Qibla Aligned",
   "qiblaYourLocationLabel": "Your location",
   "qiblaRouteCaption": "{origin} to the Kaaba",
-  "@qiblaRouteCaption": {"placeholders": {"origin": {"type": "String"}}},
+  "@qiblaRouteCaption": {
+    "placeholders": {
+      "origin": {
+        "type": "String"
+      }
+    }
+  },
   "qiblaFlyingLabel": "flying",
   "qiblaCamelLabel": "by camel",
   "qiblaFootLabel": "on foot",
   "qiblaHoursAbbrev": "≈ {hours} hrs",
-  "@qiblaHoursAbbrev": {"placeholders": {"hours": {"type": "int"}}},
+  "@qiblaHoursAbbrev": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
   "qiblaDaysAbbrev": "≈ {days} days",
-  "@qiblaDaysAbbrev": {"placeholders": {"days": {"type": "int"}}},
+  "@qiblaDaysAbbrev": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
   "qiblaMonthsAbbrev": "≈ {months} months",
-  "@qiblaMonthsAbbrev": {"placeholders": {"months": {"type": "int"}}},
+  "@qiblaMonthsAbbrev": {
+    "placeholders": {
+      "months": {
+        "type": "int"
+      }
+    }
+  },
   "qiblaFacingReadoutLabel": "FACING",
   "qiblaBearingReadoutLabel": "QIBLA",
   "qiblaHoldLevelLabel": "Hold level",
   "qiblaFlatSurfaceCaption": "Keep phone flat, away from metal.",
   "qiblaTravelEstimateSemanticLabel": "Rough travel time estimates: {hours} hours flying, {days} days by camel, {months} months on foot",
-  "@qiblaTravelEstimateSemanticLabel": {"placeholders": {"hours": {"type": "int"}, "days": {"type": "int"}, "months": {"type": "int"}}},
-
+  "@qiblaTravelEstimateSemanticLabel": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      },
+      "months": {
+        "type": "int"
+      }
+    }
+  },
   "quranScreenTitle": "Quran",
   "bookmarksLabel": "Bookmarks",
   "quranCoverTapToBegin": "Tap or swipe to begin",
@@ -95,27 +154,79 @@
   "searchQuranSemanticLabel": "Search the Quran",
   "searchHintText": "Search…",
   "searchResultSemanticLabel": "Search result: Surah {surahId}, Ayah {ayahNumber}",
-  "@searchResultSemanticLabel": {"placeholders": {"surahId": {"type": "int"}, "ayahNumber": {"type": "int"}}},
+  "@searchResultSemanticLabel": {
+    "placeholders": {
+      "surahId": {
+        "type": "int"
+      },
+      "ayahNumber": {
+        "type": "int"
+      }
+    }
+  },
   "surahAyahLabel": "Surah {surahId}, Ayah {ayahNumber}",
-  "@surahAyahLabel": {"placeholders": {"surahId": {"type": "int"}, "ayahNumber": {"type": "int"}}},
+  "@surahAyahLabel": {
+    "placeholders": {
+      "surahId": {
+        "type": "int"
+      },
+      "ayahNumber": {
+        "type": "int"
+      }
+    }
+  },
   "surahReaderTitle": "Surah {surahId}",
-  "@surahReaderTitle": {"placeholders": {"surahId": {"type": "int"}}},
+  "@surahReaderTitle": {
+    "placeholders": {
+      "surahId": {
+        "type": "int"
+      }
+    }
+  },
   "quranAssetMissingMessage": "Add a Quran source file to enable this feature.",
   "quranVerificationFailedMessage": "Reinstall or update the app to restore the Quran text — the file on this device did not pass verification.",
   "importingQuranProgressSemanticLabel": "Importing Quran text, {percent} percent complete",
-  "@importingQuranProgressSemanticLabel": {"placeholders": {"percent": {"type": "int"}}},
+  "@importingQuranProgressSemanticLabel": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "importingQuranLabel": "Importing Quran text…",
-
   "azkarScreenTitle": "Azkar",
   "dhikrCountSemanticLabel": "Count for this dhikr: {count} of {total}",
-  "@dhikrCountSemanticLabel": {"placeholders": {"count": {"type": "int"}, "total": {"type": "int"}}},
+  "@dhikrCountSemanticLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "countHint": "Double tap to count one repetition",
   "sourceLabel": "Source: {source}",
-  "@sourceLabel": {"placeholders": {"source": {"type": "String"}}},
-
+  "@sourceLabel": {
+    "placeholders": {
+      "source": {
+        "type": "String"
+      }
+    }
+  },
   "nextPrayerLabel": "Next prayer",
   "nextPrayerAnnouncement": "Next prayer: {name} at {time}",
-  "@nextPrayerAnnouncement": {"placeholders": {"name": {"type": "String"}, "time": {"type": "String"}}},
+  "@nextPrayerAnnouncement": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
   "ishaPassedAnnouncement": "Isha has passed; next prayer is tomorrow's Fajr",
   "todayLabel": "Today",
   "setLocationPrompt": "Set your location on the Prayer Times tab to see today's schedule here.",
@@ -123,9 +234,14 @@
   "locationNameDialogTitle": "Location name",
   "editLocationNameHint": "Double tap to edit your location name",
   "locationLabelSemanticValue": "Location: {label}",
-  "@locationLabelSemanticValue": {"placeholders": {"label": {"type": "String"}}},
+  "@locationLabelSemanticValue": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
   "locationNameHint": "e.g. Amman, Jordan",
-
   "qiblaLabel": "Qibla",
   "calendarLabel": "Calendar",
   "calendarRemindersTitle": "Reminders",
@@ -135,7 +251,6 @@
   "calendarReminderDeleteHint": "Double tap to delete this reminder",
   "zakatCalculatorLabel": "Zakat calculator",
   "aboutLabel": "About",
-
   "calculationSectionHeader": "Calculation",
   "manualAdjustmentsSectionHeader": "Manual adjustments (minutes)",
   "iqamathOffsetsSectionHeader": "Iqamath offsets (minutes after adhan)",
@@ -164,37 +279,77 @@
   "countryMalaysia": "Malaysia",
   "countryUnitedKingdom": "United Kingdom",
   "countryUnitedStates": "United States",
-
   "themeSemanticLabel": "Theme",
   "arabicTextSizeSemanticLabel": "Arabic text size",
   "hijriOffsetLabel": "Hijri offset",
   "decreaseHijriOffsetLabel": "Decrease Hijri offset",
   "increaseHijriOffsetLabel": "Increase Hijri offset",
   "decreaseOffsetLabel": "Decrease {label} offset",
-  "@decreaseOffsetLabel": {"placeholders": {"label": {"type": "String"}}},
+  "@decreaseOffsetLabel": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
   "increaseOffsetLabel": "Increase {label} offset",
-  "@increaseOffsetLabel": {"placeholders": {"label": {"type": "String"}}},
+  "@increaseOffsetLabel": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
   "decreaseIqamathOffsetLabel": "Decrease {label} iqamath offset",
-  "@decreaseIqamathOffsetLabel": {"placeholders": {"label": {"type": "String"}}},
+  "@decreaseIqamathOffsetLabel": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
   "increaseIqamathOffsetLabel": "Increase {label} iqamath offset",
-  "@increaseIqamathOffsetLabel": {"placeholders": {"label": {"type": "String"}}},
+  "@increaseIqamathOffsetLabel": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
   "extraMinutesAfterIqamathLabel": "Extra minutes after iqamath",
   "decreaseExtraSilentMinutesLabel": "Decrease extra silent minutes",
   "increaseExtraSilentMinutesLabel": "Increase extra silent minutes",
   "grantDndAccessLabel": "Grant Do Not Disturb access",
   "grantDndAccessHint": "Required for Silent Mode to change the ringer automatically",
   "silentModeToggleSemanticLabel": "{label} silent mode",
-  "@silentModeToggleSemanticLabel": {"placeholders": {"label": {"type": "String"}}},
+  "@silentModeToggleSemanticLabel": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
   "notificationToggleSemanticLabel": "{label} notification",
-  "@notificationToggleSemanticLabel": {"placeholders": {"label": {"type": "String"}}},
+  "@notificationToggleSemanticLabel": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
   "previewAdhanSemanticLabel": "Preview {label} Adhan",
-  "@previewAdhanSemanticLabel": {"placeholders": {"label": {"type": "String"}}},
+  "@previewAdhanSemanticLabel": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
   "playPreviewHint": "Double tap to play",
   "stopPreviewHint": "Double tap to stop",
   "aboutNoorSemanticLabel": "About noor",
   "supportNoorTitle": "Support noor",
   "supportNoorMessage": "noor is offline and ad-free — always. If you would like to support its development, details are on the project page. JazakAllahu khairan.",
-
   "appTagline": "A clean, privacy-first, ad-free Islamic utility app. Fully offline: no ads, no analytics, no remote telemetry.",
   "typefacesHeader": "Typefaces",
   "fontRoleDisplay": "Display — prayer times, the Bismillah, headers",
@@ -209,15 +364,19 @@
   "licenceExpandHint": "Double tap to expand",
   "licenceCollapseHint": "Double tap to collapse",
   "packageLicenceSemanticLabel": "{package} licence",
-  "@packageLicenceSemanticLabel": {"placeholders": {"package": {"type": "String"}}},
-
+  "@packageLicenceSemanticLabel": {
+    "placeholders": {
+      "package": {
+        "type": "String"
+      }
+    }
+  },
   "textSourcesHeader": "Text sources",
   "quranSourceAttribution": "Quran text: Tanzil Quran Text (Uthmani, version 1.0.2), Copyright © Tanzil.net, licensed under Creative Commons Attribution 3.0. Unmodified verbatim copy; see assets/quran/README.md for full provenance and verification details.",
   "copyTanzilLinkSemanticLabel": "Copy tanzil.net link",
   "copyTanzilLinkHint": "Double tap to copy the Tanzil Project web address",
   "copiedTanzilMessage": "Copied tanzil.net",
   "englishTranslationAttribution": "English translation: Saheeh International (Umm Muhammad), via Tanzil.net. Tanzil restricts translations to non-commercial use; see assets/quran_translations/README.md for full provenance and license detail.",
-
   "goldSilverHeader": "Gold & silver",
   "goldGramsLabel": "Gold (grams)",
   "goldPriceLabel": "Gold price per gram (today)",
@@ -232,15 +391,34 @@
   "zakatDueLabel": "Zakat due (2.5%)",
   "nisabPromptMessage": "Enter a gold or silver price to see the nisab threshold.",
   "nisabThresholdMessage": "Nisab threshold: {threshold} — {met}.",
-  "@nisabThresholdMessage": {"placeholders": {"threshold": {"type": "String"}, "met": {"type": "String"}}},
+  "@nisabThresholdMessage": {
+    "placeholders": {
+      "threshold": {
+        "type": "String"
+      },
+      "met": {
+        "type": "String"
+      }
+    }
+  },
   "nisabMetLabel": "met",
   "nisabNotMetLabel": "not yet met",
   "zakatSummarySemanticLabel": "Net wealth {netWealth}. {nisabLabel} Zakat due: {zakatDue}.",
-  "@zakatSummarySemanticLabel": {"placeholders": {"netWealth": {"type": "String"}, "nisabLabel": {"type": "String"}, "zakatDue": {"type": "String"}}},
-
+  "@zakatSummarySemanticLabel": {
+    "placeholders": {
+      "netWealth": {
+        "type": "String"
+      },
+      "nisabLabel": {
+        "type": "String"
+      },
+      "zakatDue": {
+        "type": "String"
+      }
+    }
+  },
   "previousMonthLabel": "Previous month",
   "nextMonthLabel": "Next month",
-
   "languageEnglish": "English",
   "languageTamil": "தமிழ்",
   "languageSinhala": "සිංහල",
@@ -248,7 +426,6 @@
   "switchLanguageHint": "Double tap to switch the app's language to this",
   "themeToggleSemanticLabel": "Theme",
   "themeToggleHint": "Double tap to switch between dark, light, and system theme",
-
   "pilgrimageLabel": "Hajj & Umrah",
   "pilgrimageMoreRowHint": "Double tap to open the Hajj and Umrah tracker",
   "profilePickerTitle": "Choose a pilgrim",
@@ -263,9 +440,13 @@
   "createProfileButtonLabel": "Create profile",
   "createProfileButtonHint": "Double tap to save this profile",
   "selectProfileHint": "Double tap to continue as {name}",
-  "@selectProfileHint": {"placeholders": {"name": {"type": "String"}}},
-  "cancelLabel": "Cancel",
-
+  "@selectProfileHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "sessionSetupTitle": "Start a session",
   "pilgrimageTypeLabel": "Type",
   "umrahLabel": "Umrah",
@@ -278,12 +459,17 @@
   "resumeSessionMessage": "You have an unfinished session in progress.",
   "resumeSessionButtonLabel": "Resume",
   "resumeSessionButtonHint": "Double tap to continue your unfinished session",
-
   "tawafScreenTitle": "Tawaf",
   "tawafCounterSemanticLabel": "Tawaf circuit",
   "tawafIncrementHint": "Double tap to count one circuit",
   "circuitProgressLabel": "Circuit {count} of 7",
-  "@circuitProgressLabel": {"placeholders": {"count": {"type": "int"}}},
+  "@circuitProgressLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "tawafCompleteMessage": "Tawaf complete.",
   "continueToSaiButtonLabel": "Continue to Sa'i",
   "continueToSaiButtonHint": "Double tap to move on to Sa'i",
@@ -293,30 +479,51 @@
   "ramalTitle": "Ramal",
   "ramalExplanation": "Men walk briskly with short steps for the first three circuits, then return to a normal pace from the fourth circuit onward.",
   "ramalBadgeLabel": "Ramal: brisk pace",
-
   "saiScreenTitle": "Sa'i",
   "saiCounterSemanticLabel": "Sa'i round",
   "saiIncrementHint": "Double tap to count one round",
   "roundProgressLabel": "Round {count} of 7",
-  "@roundProgressLabel": {"placeholders": {"count": {"type": "int"}}},
+  "@roundProgressLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "saiDirectionSafaToMarwah": "Safa to Marwah",
   "saiDirectionMarwahToSafa": "Marwah to Safa",
   "saiDirectionExplanation": "Sa'i is walking seven times between the hills of Safa and Marwah, alternating direction each round.",
   "completeSessionButtonLabel": "Complete",
   "completeSessionButtonHint": "Double tap to finish this session",
-
   "completionScreenTitle": "Alhamdulillah",
   "completionMessage": "May Allah accept your {type}.",
-  "@completionMessage": {"placeholders": {"type": {"type": "String"}}},
+  "@completionMessage": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
   "completionUmrahCountLabel": "Umrah completed: {count}",
-  "@completionUmrahCountLabel": {"placeholders": {"count": {"type": "int"}}},
+  "@completionUmrahCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "completionHajjCountLabel": "Hajj completed: {count}",
-  "@completionHajjCountLabel": {"placeholders": {"count": {"type": "int"}}},
+  "@completionHajjCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "doneButtonLabel": "Done",
   "doneButtonHint": "Double tap to return",
   "ofSevenSuffix": "of 7",
   "selectOptionHint": "Double tap to select",
-
   "umrahGuideLabel": "Umrah Guide",
   "umrahGuideMoreRowHint": "Double tap to open the Umrah guide",
   "hajjGuideLabel": "Hajj Guide",
@@ -324,7 +531,6 @@
   "scholarConfirmationNotice": "Confirm all ritual details with your scholar or Hajj group.",
   "guideTextNotLoadedMessage": "Guide text not yet loaded from a verified source",
   "guideBodyEnglishOnlyNote": "Full description available in English only for now",
-
   "umrahStep1Title": "1. Ghusl and ihram",
   "umrahStep2Title": "2. Niyyah (intention)",
   "umrahStep3Title": "3. Talbiyah",
@@ -334,9 +540,21 @@
   "umrahStep7Title": "7. Sa'i (seven passages)",
   "umrahStep8Title": "8. Halq or taqsir",
   "guideStepLabel": "Step {number}",
-  "@guideStepLabel": {"placeholders": {"number": {"type": "int"}}},
+  "@guideStepLabel": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
   "guideDayLabel": "Day {number}",
-  "@guideDayLabel": {"placeholders": {"number": {"type": "int"}}},
+  "@guideDayLabel": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
   "talbiyahSectionTitle": "Talbiyah",
   "guideReferenceLabel": "Reference",
   "rabbanaSectionTitle": "Suggested supplication — Qur'an 2:201",
@@ -344,14 +562,37 @@
   "tawafDuaSectionTitle": "Dua to recite",
   "saiDuaSectionTitle": "Dhikr to recite",
   "reciteCountLabel": "Recite ×{count}",
-  "@reciteCountLabel": {"placeholders": {"count": {"type": "int"}}},
+  "@reciteCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "todaysPrayersLabel": "Today's prayers",
-
   "assalamuAlaikumGreeting": "Assalamu Alaikum",
   "dayStreakBadgeLabel": "{days} DAY STREAK",
-  "@dayStreakBadgeLabel": {"placeholders": {"days": {"type": "int"}}},
+  "@dayStreakBadgeLabel": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
   "goalsProgressLabel": "{completed}/{total} goals · {percent}%",
-  "@goalsProgressLabel": {"placeholders": {"completed": {"type": "int"}, "total": {"type": "int"}, "percent": {"type": "int"}}},
+  "@goalsProgressLabel": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "suhoorLabel": "Suhoor",
   "iftarLabel": "Iftar",
   "ayahOfTheDayTitle": "Ayah of the Day",
@@ -361,17 +602,41 @@
   "dailyGoalsSectionTitle": "Today's Spiritual Goals",
   "noPrayerStreakMessage": "No current prayer streak",
   "prayerStreakLabel": "Prayer streak: {count}d",
-  "@prayerStreakLabel": {"placeholders": {"count": {"type": "int"}}},
+  "@prayerStreakLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "fastingTodayLabel": "Fasting today",
   "markFastingHint": "Double tap to mark today as fasted",
   "unmarkFastingHint": "Double tap to unmark today as fasted",
   "noFastingStreakMessage": "No current fasting streak",
   "fastingStreakLabel": "Fasting streak: {count}d",
-  "@fastingStreakLabel": {"placeholders": {"count": {"type": "int"}}},
+  "@fastingStreakLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "markPrayerDoneHint": "Double tap to mark {label} done",
-  "@markPrayerDoneHint": {"placeholders": {"label": {"type": "String"}}},
+  "@markPrayerDoneHint": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
   "unmarkPrayerHint": "Double tap to unmark {label}",
-  "@unmarkPrayerHint": {"placeholders": {"label": {"type": "String"}}},
+  "@unmarkPrayerHint": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
   "locationSetViaGpsLabel": "Location: current (GPS)",
   "locationSetLabel": "Location set",
   "changeLocationSemanticLabel": "Change location",
@@ -404,13 +669,40 @@
   "progressMsgAlmost": "Almost there, you are doing well today.",
   "progressMsgPerfect": "All five prayers today. May Allah accept them.",
   "progressMsgStreak": "{count} days in a row. Keep it going.",
-  "@progressMsgStreak": {"placeholders": {"count": {"type": "int"}}},
+  "@progressMsgStreak": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "progressTodaySemantics": "{count} of 5 prayers done today",
-  "@progressTodaySemantics": {"placeholders": {"count": {"type": "int"}}},
+  "@progressTodaySemantics": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "progressPercentSemantics": "{percent} percent of prayers kept in the last 7 days",
-  "@progressPercentSemantics": {"placeholders": {"percent": {"type": "int"}}},
+  "@progressPercentSemantics": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "progressBarSemantics": "{day}: {count} of 5 prayers",
-  "@progressBarSemantics": {"placeholders": {"day": {"type": "String"}, "count": {"type": "int"}}},
+  "@progressBarSemantics": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "trackerPreviousDay": "Previous day",
   "trackerNextDay": "Next day",
   "trackerViewProgress": "View your progress",
@@ -450,9 +742,24 @@
   "downloadedAudioDeleting": "Deleting...",
   "downloadedAudioDeleteHint": "Frees the storage used by downloaded surah recitations — bundled audio is unaffected",
   "currentTimeSemantics": "Current time {time}",
-  "@currentTimeSemantics": {"placeholders": {"time": {"type": "String"}}},
+  "@currentTimeSemantics": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
   "downloadedAudioSummary": "{count, plural, =1{1 downloaded surah} other{{count} downloaded surahs}} — {size} of storage",
-  "@downloadedAudioSummary": {"placeholders": {"count": {"type": "int"}, "size": {"type": "String"}}},
+  "@downloadedAudioSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
   "privacyStatement": "No ads, no tracking. Your data stays on your phone.",
   "helpFaqLabel": "Help & FAQ",
   "helpFaqHint": "Double tap for answers to common questions",
@@ -479,18 +786,42 @@
   "helpQ9": "How do I report a problem?",
   "helpA9": "Open Settings, then Send Feedback. Describe what happened and what you expected.",
   "aboutVersion": "Version {version}",
-  "@aboutVersion": {"placeholders": {"version": {"type": "String"}}},
+  "@aboutVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
   "prayerNotYetDueHint": "Not yet due today",
   "qiblaFigure8Hint": "Move your phone in a figure 8 to calibrate the compass.",
   "qiblaStaticArrowMessage": "No compass sensor was found on this phone. The arrow shows the Qibla direction measured from north: face north, then turn toward the arrow.",
   "qiblaApproxLocationMessage": "Using an approximate location. Allow location for an exact direction.",
   "qiblaAllowLocation": "Allow location",
   "qiblaDistanceToKaaba": "{km} km to the Kaaba",
-  "@qiblaDistanceToKaaba": {"placeholders": {"km": {"type": "int"}}},
+  "@qiblaDistanceToKaaba": {
+    "placeholders": {
+      "km": {
+        "type": "int"
+      }
+    }
+  },
   "qiblaDegreesFromNorth": "{degrees}° from north",
-  "@qiblaDegreesFromNorth": {"placeholders": {"degrees": {"type": "int"}}},
+  "@qiblaDegreesFromNorth": {
+    "placeholders": {
+      "degrees": {
+        "type": "int"
+      }
+    }
+  },
   "qiblaNeedleSemantics": "Qibla arrow pointing {degrees} degrees from the top of the phone",
-  "@qiblaNeedleSemantics": {"placeholders": {"degrees": {"type": "int"}}},
+  "@qiblaNeedleSemantics": {
+    "placeholders": {
+      "degrees": {
+        "type": "int"
+      }
+    }
+  },
   "welcomeLanguageLabel": "Choose your language",
   "welcomeLanguageHint": "Double tap to set the app language",
   "welcomeTitle": "Welcome to noor",
@@ -534,25 +865,91 @@
   "commonSave": "Save",
   "commonCancel": "Cancel",
   "progressDayTitle": "{date}",
-  "@progressDayTitle": {"placeholders": {"date": {"type": "String"}}},
+  "@progressDayTitle": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "progressDaySummary": "{count} of 5 prayers",
-  "@progressDaySummary": {"placeholders": {"count": {"type": "int"}}},
+  "@progressDaySummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "progressBarTapSemantics": "{day}: {count} of 5 prayers",
-  "@progressBarTapSemantics": {"placeholders": {"day": {"type": "String"}, "count": {"type": "int"}}},
+  "@progressBarTapSemantics": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "progressGoalLine": "{done} of {goal} prayers this week",
-  "@progressGoalLine": {"placeholders": {"done": {"type": "int"}, "goal": {"type": "int"}}},
+  "@progressGoalLine": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
   "progressGoalValue": "{goal} prayers a week",
-  "@progressGoalValue": {"placeholders": {"goal": {"type": "int"}}},
+  "@progressGoalValue": {
+    "placeholders": {
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
   "progressBadgeLabel": "{days} days",
-  "@progressBadgeLabel": {"placeholders": {"days": {"type": "int"}}},
+  "@progressBadgeLabel": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
   "progressBadgeEarned": "{days} day streak badge, earned",
-  "@progressBadgeEarned": {"placeholders": {"days": {"type": "int"}}},
+  "@progressBadgeEarned": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
   "progressBadgeLocked": "{days} day streak badge, not earned yet",
-  "@progressBadgeLocked": {"placeholders": {"days": {"type": "int"}}},
+  "@progressBadgeLocked": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
   "progressStreakSemantics": "Current streak {days} days",
-  "@progressStreakSemantics": {"placeholders": {"days": {"type": "int"}}},
+  "@progressStreakSemantics": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
   "progressNextBadge": "Next badge at {days} days",
-  "@progressNextBadge": {"placeholders": {"days": {"type": "int"}}},
+  "@progressNextBadge": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
   "nextPrayerInLabel": "Next prayer in",
   "offLabel": "Off",
   "couldNotOpenPlayStore": "Could not open the Play Store.",
@@ -566,5 +963,27 @@
   "downloadFailedRetry": "Download failed. Please try again.",
   "sendFeedbackTitle": "Send Feedback",
   "couldNotOpenApp": "Couldn't open {appName} — is it installed?",
-  "@couldNotOpenApp": {"placeholders": {"appName": {"type": "String"}}}
+  "@couldNotOpenApp": {
+    "placeholders": {
+      "appName": {
+        "type": "String"
+      }
+    }
+  },
+  "preAdhanReminderLabel": "Pre-adhan reminder",
+  "preAdhanReminderMinutesBefore": "{m} minutes before",
+  "backupPassphraseTitleChoose": "Choose a backup passphrase",
+  "backupPassphraseTitleEnter": "Enter the backup passphrase",
+  "backupPassphraseHint": "You'll need this to restore the backup later — noor doesn't store it anywhere, so if it's lost, the backup can't be recovered.",
+  "backupPassphraseLabel": "Passphrase",
+  "backupPassphraseConfirmLabel": "Confirm passphrase",
+  "backupPassphraseTooShort": "Use at least 6 characters.",
+  "backupPassphraseMismatch": "Passphrases don't match.",
+  "@preAdhanReminderMinutesBefore": {
+    "placeholders": {
+      "m": {
+        "type": "int"
+      }
+    }
+  }
 }

@@ -6,6 +6,7 @@
 import 'package:flutter/material.dart';
 import '../../../../core/constants/app_color_tokens.dart';
 import '../../../../core/constants/app_typography.dart';
+import '../../../../l10n/generated/app_localizations.dart';
 
 
 /// Returns the entered passphrase, or `null` if cancelled.
@@ -33,12 +34,13 @@ class _PassphraseDialogState extends State<_PassphraseDialog> {
   String? _error;
 
   void _submit() {
+    final l10n = AppLocalizations.of(context)!;
     if (_passphrase.text.length < 6) {
-      setState(() => _error = 'Use at least 6 characters.');
+      setState(() => _error = l10n.backupPassphraseTooShort);
       return;
     }
     if (widget.confirmationRequired && _passphrase.text != _confirm.text) {
-      setState(() => _error = "Passphrases don't match.");
+      setState(() => _error = l10n.backupPassphraseMismatch);
       return;
     }
     Navigator.of(context).pop(_passphrase.text);
@@ -49,7 +51,7 @@ class _PassphraseDialogState extends State<_PassphraseDialog> {
     return AlertDialog(
       backgroundColor: context.colors.card,
       title: Text(
-        widget.confirmationRequired ? 'Choose a backup passphrase' : 'Enter the backup passphrase',
+        widget.confirmationRequired ? AppLocalizations.of(context)!.backupPassphraseTitleChoose : AppLocalizations.of(context)!.backupPassphraseTitleEnter,
         style: AppTypography.body(context.colors.ink),
       ),
       content: Column(
@@ -57,9 +59,7 @@ class _PassphraseDialogState extends State<_PassphraseDialog> {
         children: [
           if (widget.confirmationRequired)
             Text(
-              "You'll need this to restore the backup later — noor doesn't "
-              "store it anywhere, so if it's lost, the backup can't be "
-              "recovered.",
+              AppLocalizations.of(context)!.backupPassphraseHint,
               style: TextStyle(color: context.colors.sage, fontSize: AppTypography.captionSize),
             ),
           const SizedBox(height: 12),
@@ -68,7 +68,7 @@ class _PassphraseDialogState extends State<_PassphraseDialog> {
             obscureText: true,
             autofocus: true,
             style: AppTypography.body(context.colors.ink),
-            decoration: const InputDecoration(labelText: 'Passphrase'),
+            decoration: InputDecoration(labelText: AppLocalizations.of(context)!.backupPassphraseLabel),
           ),
           if (widget.confirmationRequired) ...[
             const SizedBox(height: 8),
@@ -76,7 +76,7 @@ class _PassphraseDialogState extends State<_PassphraseDialog> {
               controller: _confirm,
               obscureText: true,
               style: AppTypography.body(context.colors.ink),
-              decoration: const InputDecoration(labelText: 'Confirm passphrase'),
+              decoration: InputDecoration(labelText: AppLocalizations.of(context)!.backupPassphraseConfirmLabel),
             ),
           ],
           if (_error != null) ...[
@@ -88,9 +88,9 @@ class _PassphraseDialogState extends State<_PassphraseDialog> {
       actions: [
         TextButton(
           onPressed: () => Navigator.of(context).pop(),
-          child: const Text('Cancel'),
+          child: Text(AppLocalizations.of(context)!.commonCancel),
         ),
-        TextButton(onPressed: _submit, child: const Text('Continue')),
+        TextButton(onPressed: _submit, child: Text(AppLocalizations.of(context)!.onboardingContinue)),
       ],
     );
   }
