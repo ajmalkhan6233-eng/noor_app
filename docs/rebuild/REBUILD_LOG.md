@@ -23,15 +23,29 @@ Started: 2026-12-13
 - Version 2.0.0+10, app label "Noor".
 - Analyze: 0 issues. Tests: 570 passed.
 
-## J14 Partial
-- Removed 1.15 text-scale boost; follows OS scale directly. Test updated.
-- Full ARB/string audit and Semantics pass not done in this run (large; screens still carry some hard-coded English). Listed as remaining work.
+## J13 More / Settings / About
+- Done. Removed all donation text (ARB keys, AboutDonateSection widget, imports, comments). `grep -ri donat lib/` is empty.
+- Added 15 ARB keys for previously hard-coded English strings (nextPrayerInLabel, offLabel, couldNotOpenPlayStore, checkForUpdateLabel, advancedTimingLabel, privacyPolicyTitle, backupAndRestoreTitle, yourNameOnDevice, progressTitle, fullQuranTitle, downloadFailedRetry, sendFeedbackTitle, couldNotOpenApp) and replaced them in 11 files.
+- Commit: pending (this run).
+
+## J14 Strings + accessibility
+- Partial. Removed 1.15 text-scale boost; follows OS scale directly. Test updated.
+- Added 15 ARB keys and replaced hard-coded English in prayer_countdown_row, pre_adhan_reminder_chip, privacy_policy_screen, backup_restore_screen, profile_name_card, progress_screen, full_quran_screen, advanced_timing_section, check_update_row, send_feedback_screen, surah_audio_button.
+- Created docs/rebuild/TRANSLATE_LIST.md (148 untranslated keys for human translation).
+- Remaining: Semantics labels and other hard-coded English strings in some widgets (e.g. 'Add a name', 'Save name' tooltips). Deferred.
+- Analyze: 0 issues. Tests: 570 passed.
+
+## J17 Hand back
+- REBUILD_LOG.md updated with progress. Blocked items listed first below.
+- AI_MEMORY/LIVE.md updated.
+- Stop. Do not merge to main. Do not upload to Play.
 
 ## Blocked / UNVERIFIED
 - J16 Cloud APK: gh not authenticated on this PC. Ajmal to dispatch "Build arm64-only APK" on rebuild/v2 via Actions page, or set GH_TOKEN.
 - Phone-only items (adhan, Qibla, silent mode, etc.) remain UNVERIFIED until tested on Android.
-- J4-J13 screen rewrites: decoration stubs make the app compile and run simply, but screens still carry old code. Further simplification possible in later passes.
-- J15 cleanup (files > 150 lines, stream subscription cancellation) not fully done.
+- J4-J12 screen rewrites: decoration stubs make the app compile and run simply, but screens still carry old code. Further simplification possible in later passes. These are large rewrites deferred.
+- J15 cleanup: 20+ files exceed 150 lines (data/repo/widget files). Stream subscriptions already cancelled in checked cubits. `adhan/src/internal` import kept (no public API replacement; needed to check if sun angle is reachable). Not fully done.
+- J14 remaining: Semantics labels and some hard-coded English strings in a few widgets (e.g. 'Add a name', 'Save name' tooltips) not yet localized.
 
 ## Phone test checklist (for Ajmal)
 - [ ] App opens at once (no animation)

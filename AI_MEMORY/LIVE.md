@@ -1,6 +1,6 @@
 # LIVE
 
-- 2026-12-13: Freebuff rebuild ordered on branch rebuild/v2 (simple design, keep verified engine). Brief: docs/rebuild/NOOR_REBUILD_MASTER.md, jobs: docs/rebuild/00_JOB_LIST.md. main untouched.
+- 2026-12-13: Freebuff rebuild on rebuild/v2. J2+J3+J13+J14 partial done; decoration dropped, simple Material 3 theme, donation text removed, 15 ARB keys added. Analyze 0, tests 570 pass. Blocked: J16 APK (gh unauth), phone-only UNVERIFIED. main untouched.
 
 ## 2026-11-19 night
 
