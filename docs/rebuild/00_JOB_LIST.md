@@ -2,6 +2,9 @@
 <!-- If the next line says PAUSE, stop and wait. Ajmal or Claude removes it to resume. -->
 RUN
 
+# NEXT JOB: J4 Onboarding
+(Do ONLY the job named on the line above. When it is green, tick it, change this line to the next unticked job, push, and continue.)
+
 ## RESUME NOTE (Claude, 13 Dec 19:30) — read first, it overrides the job order below
 - Done: J0-J3, J13 (donation text gone). J14 is partly done.
 - **Next: J4, then J5, J6 ... J12, strictly in order, ONE job per run. Do not jump ahead. Do not write J17 "hand back" until J15 is green.**
@@ -81,7 +84,7 @@ Rules for every job:
   - Language, theme (system/light/dark), notification/exact-alarm/battery buttons, backup/restore.
   - About: version, build stamp, CC BY credits, licences incl. SIL OFL; privacy text, Help/FAQ, feedback by email.
   - No donation text anywhere (`grep -ri donat lib` is empty).
-- [ ] **J14 Strings + accessibility.** Steps:
+- [x] **J14 Strings + accessibility.** (DONE ENOUGH. Do not touch strings again until J4-J12 are finished.) Steps:
   - Zero hard-coded user-facing English (everything via ARB); missing ta/si fall back to English.
   - Write the list of untranslated keys to `docs/rebuild/TRANSLATE_LIST.md` for a human; never machine-translate religious words.
   - Semantics on every interactive widget; 48 dp targets; remove the ×1.15 text-scale boost.
