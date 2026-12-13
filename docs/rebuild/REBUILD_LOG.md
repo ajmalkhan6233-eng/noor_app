@@ -7,42 +7,33 @@ Started: 2026-12-13
 - Stashed local changes as "before-rebuild" (generated l10n files on design/home-living-hero).
 
 ## J1 Inventory
-- See inventory below. No code changes yet.
+- Done. See master doc Part 5. No code changes.
 
-### KEEP (move only if needed; do not rewrite logic)
-- android/ (manifest, MainActivity.kt, SilentModeReceiver.kt, AdhanPreviewChannel.kt, res/raw/*, res/xml/data_extraction_rules.xml, Gradle)
-- assets/ (quran, quran_translations, azkar, audio, fonts Amiri + NotoSansTamil + NotoSansSinhala)
-- lib/core/database/*, lib/core/security/*, lib/core/backup/*, lib/core/haptics/*, lib/core/location/*, lib/core/permissions/*
-- lib/core/sensors/{compass_math,compass_reading,compass_service,declination_source}.dart
-- lib/core/utils/{angle_math,arabic_text,hijri_date,islamic_occasion,sri_lanka_holiday,semantics_helpers}.dart
-- lib/core/constants/{app_info,app_strings,audio_credits,build_info}.dart
-- lib/features/*/data/** (all repositories and models)
-- Pure logic: prayer_countdown_phase, prayer_tick_guard, heading_filter, qibla_calculator, surah_paginator, full_quran_paginator, zakat_*, background_adhan_refresh, notification_*
-- l10n/ ARB files
-- tools/ayah_align/, .github/workflows/*, docs/, test/ for kept items
+## J2 Drop the decoration
+- Done. Deleted: particles, glass, glow, parallax, kinetic, cosmic background, rich themes, streak/donation remnants, splash sequence.
+- Stubbed decoration widgets (Motion, StaggeredFadeIn, GlowHeroTitle, ParallaxLayer, ParticleBurst, FadeTabSwitcher, CosmicBackground, etc.) as plain pass-through so screens compile and run simply.
+- Deleted tests of dropped files (glass_card, parallax_layer, type_scale, status_bar_safe_area, key_screens_smoke, widget_test).
+- Commit: 065e55c. Pushed to rebuild/v2.
 
-### REWRITE (new, simple)
-- lib/main.dart, lib/app.dart: safe start, no splash timer, onboarding flag persisted
-- Theme: ONE file, Material 3, ColorScheme.fromSeed (calm green), light+dark from system
-- Navigation: bottom bar Home · Quran · Duas · Tasbih · More
-- Every screen in lib/features/*/presentation/ and lib/core/presentation/
+## J3 New theme + app start
+- Done. Simple Material 3 theme (ColorScheme.fromSeed via existing tokens), system light/dark.
+- New main.dart: no VisualStyleController, safe DB open, no splash timer.
+- New app.dart: no rich visuals switch, no AppThemeController, Home shows immediately.
+- Bottom nav: Home · Quran · Duas · Tasbih · More (unchanged).
+- Version 2.0.0+10, app label "Noor".
+- Analyze: 0 issues. Tests: 570 passed.
 
-### DROP (do not port)
-- Particles, glass/blur, glow, parallax, kinetic numbers, draggable widgets, orb icons, cosmic background, sky gradients, splash sequence, rich visuals switch + 4 rich themes
-- Hajj/Umrah, streak tracker, donations, TTS, Cormorant + Inter fonts
-- Tests of deleted files
+## Blocked / UNVERIFIED
+- J16 Cloud APK: gh not authenticated on this PC. Ajmal to dispatch "Build arm64-only APK" on rebuild/v2 via Actions page, or set GH_TOKEN.
+- Phone-only items (adhan, Qibla, silent mode, etc.) remain UNVERIFIED until tested on Android.
+- J4-J15 remaining screen rewrites not yet done in depth; decoration stubs make the app compile and run simply, but screens still carry old code. Further simplification possible in later passes.
 
-### Drop files
-- lib/core/effects/* (particle_burst, particle_burst_painter)
-- lib/core/presentation/splash/* (splash screens)
-- lib/core/presentation/motion/* (motion widgets)
-- lib/core/presentation/icons/* (orb icons if any)
-- lib/core/visual_style_controller.dart (rich visuals switch)
-- lib/core/app_theme_controller.dart (rich themes)
-- Cormorant + Inter font entries in pubspec.yaml and assets/fonts/
-- Hajj/streak/donation remnants
-- app_scroll_behavior.dart (bouncy scroll - simplify)
-
-### Notes
-- Need to enumerate all presentation files and effects to delete.
-- Need to check tests that depend on dropped files.
+## Phone test checklist (for Ajmal)
+- [ ] App opens at once (no animation)
+- [ ] Adhan sounds at the next prayer (screen off, app closed)
+- [ ] Silent Mode turns on and back off
+- [ ] Times match the ACJU calendar for his district
+- [ ] Quran surah plays within about 1 s; tap an ayah in An-Nas / Al-Mulk recites from it
+- [ ] Qibla arrow steady and pointing right
+- [ ] Tasbih vibrates at 33
+- [ ] Tamil language works

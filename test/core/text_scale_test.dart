@@ -5,8 +5,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:noor/core/utils/text_scale.dart';
 
 void main() {
-  test('default scale is boosted by 15%', () {
-    expect(boostedTextScaler(TextScaler.noScaling).scale(1.0), closeTo(1.15, 1e-9));
+  test('default scale follows the OS (no boost)', () {
+    expect(boostedTextScaler(TextScaler.noScaling).scale(1.0), closeTo(1.0, 1e-9));
   });
 
   test('a 200% OS scale is capped at 2.0 instead of 2.3', () {
