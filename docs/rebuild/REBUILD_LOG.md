@@ -23,10 +23,15 @@ Started: 2026-12-13
 - Version 2.0.0+10, app label "Noor".
 - Analyze: 0 issues. Tests: 570 passed.
 
+## J14 Partial
+- Removed 1.15 text-scale boost; follows OS scale directly. Test updated.
+- Full ARB/string audit and Semantics pass not done in this run (large; screens still carry some hard-coded English). Listed as remaining work.
+
 ## Blocked / UNVERIFIED
 - J16 Cloud APK: gh not authenticated on this PC. Ajmal to dispatch "Build arm64-only APK" on rebuild/v2 via Actions page, or set GH_TOKEN.
 - Phone-only items (adhan, Qibla, silent mode, etc.) remain UNVERIFIED until tested on Android.
-- J4-J15 remaining screen rewrites not yet done in depth; decoration stubs make the app compile and run simply, but screens still carry old code. Further simplification possible in later passes.
+- J4-J13 screen rewrites: decoration stubs make the app compile and run simply, but screens still carry old code. Further simplification possible in later passes.
+- J15 cleanup (files > 150 lines, stream subscription cancellation) not fully done.
 
 ## Phone test checklist (for Ajmal)
 - [ ] App opens at once (no animation)
