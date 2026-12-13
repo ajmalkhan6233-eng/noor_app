@@ -7,7 +7,7 @@ You are rebuilding **Noor (نور)**, a free, offline Islamic prayer app (Flutte
    - If tracked files have local changes, first run `git stash push -m before-rebuild` (no `-u`).
 2. Read `docs/rebuild/NOOR_REBUILD_MASTER.md`: the full history, every bug, the rules, and the rebuild direction.
 3. Do every job in `docs/rebuild/00_JOB_LIST.md`, top to bottom, in one run. If its first line says PAUSE, stop.
-4. Log each job in `docs/rebuild/REBUILD_LOG.md`.
+4. Log each job in `docs/rebuild/REBUILD_LOG.md`. Tick it in the job list and push after EVERY job. A new session always resumes at the first unticked job (read the RESUME NOTE).
 
 ## Never
 - Push to or merge into `main`, force-push, or delete branches.

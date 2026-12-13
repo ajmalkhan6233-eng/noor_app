@@ -2,6 +2,12 @@
 <!-- If the next line says PAUSE, stop and wait. Ajmal or Claude removes it to resume. -->
 RUN
 
+## RESUME NOTE (Claude, 13 Dec 18:20) — read first
+- J0-J3 are done (ticked). **Resume at J4.** J14 is partly done (the text-scale boost is removed).
+- The J2 pass-through stubs (Motion, GlowHeroTitle, CosmicBackground, ParallaxLayer, etc.) are temporary. J4-J13 must rebuild each screen simply, without them. **Delete each stub once no screen uses it.** "Old screen code with stubs" does not count as done.
+- **Tick `[x]` in this file and push after EVERY job**, so a session that ends loses nothing. The next session starts at the first unticked job.
+- J16 APK: skip it. Claude runs the cloud APK build from its side once J15 is green. Write "READY FOR APK" at the top of REBUILD_LOG.md.
+
 Rules for every job:
 - Work on branch `rebuild/v2` only.
 - One job = one or a few small commits. After each job, push.
@@ -11,24 +17,24 @@ Rules for every job:
 - If a job is blocked, write the reason in the log, skip it, and continue with the next job. Never stop to ask Ajmal. Put the blocked items at the top of the log.
 
 ## Jobs
-- [ ] **J0 Setup.** Steps:
+- [x] **J0 Setup.** Steps:
   - `git status`. If there are local changes to tracked files: `git stash push -m before-rebuild` (no `-u`; the root `AGENTS.md` must stay).
   - `git fetch origin`, then `git checkout rebuild/v2`, then `git pull`.
   - Read NOOR_REBUILD_MASTER.md.
   - Start REBUILD_LOG.md.
-- [ ] **J1 Inventory.** List in the log:
+- [x] **J1 Inventory.** List in the log:
   - every file you will KEEP / REWRITE / DROP (Part 5)
   - every test that belongs to a DROP file (to delete with it)
 
   No code changes yet.
-- [ ] **J2 Drop the decoration.** Delete:
+- [x] **J2 Drop the decoration.** Delete:
   - effects, motion, cosmic/glass/glow/parallax/kinetic/draggable widgets, the splash sequence leftovers
   - the rich theme files and the rich-visuals controller/switch
   - Cormorant and Inter fonts (pubspec + assets)
   - Hajj/streak/donation remnants, and the tests of the deleted files
 
   Make it compile with temporary plain placeholders. Cloud green.
-- [ ] **J3 New theme + app start.** Steps:
+- [x] **J3 New theme + app start.** Steps:
   - One Material 3 theme file (seed green, light/dark from the system).
   - New `main.dart` / `app.dart`: safe database open with an error screen; no splash timer; onboarding flag persisted.
   - Native launch screen shows "Bismillah · Noor" (static).
