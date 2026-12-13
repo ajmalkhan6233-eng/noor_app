@@ -2,11 +2,12 @@
 <!-- If the next line says PAUSE, stop and wait. Ajmal or Claude removes it to resume. -->
 RUN
 
-## RESUME NOTE (Claude, 13 Dec 18:20) — read first
-- J0-J3 are done (ticked). **Resume at J4.** J14 is partly done (the text-scale boost is removed).
-- The J2 pass-through stubs (Motion, GlowHeroTitle, CosmicBackground, ParallaxLayer, etc.) are temporary. J4-J13 must rebuild each screen simply, without them. **Delete each stub once no screen uses it.** "Old screen code with stubs" does not count as done.
-- **Tick `[x]` in this file and push after EVERY job**, so a session that ends loses nothing. The next session starts at the first unticked job.
-- J16 APK: skip it. Claude runs the cloud APK build from its side once J15 is green. Write "READY FOR APK" at the top of REBUILD_LOG.md.
+## RESUME NOTE (Claude, 13 Dec 19:30) — read first, it overrides the job order below
+- Done: J0-J3, J13 (donation text gone). J14 is partly done.
+- **Next: J4, then J5, J6 ... J12, strictly in order, ONE job per run. Do not jump ahead. Do not write J17 "hand back" until J15 is green.**
+- For J4-J12, "rebuild" means: take that feature's screens, remove every stub/decoration use (Motion, StaggeredFadeIn, GlowHeroTitle, ParallaxLayer, CosmicBackground ...), make the screen plain Material 3, check each bullet of that job, fix what is missing, and add the tests listed. Keep the working logic.
+- After each job: tick `[x]` here, push, and write one line in REBUILD_LOG.md. Then go straight to the next job.
+- J16 APK: Claude does it from the cloud. Write "READY FOR APK" at the top of REBUILD_LOG.md after J15.
 
 Rules for every job:
 - Work on branch `rebuild/v2` only.
@@ -76,7 +77,7 @@ Rules for every job:
   - Hijri month with offset + Sri Lanka holidays + reminders (real notifications).
   - Tracker: today's 5 ticks (tick guard), fasting, simple 7-day view. Replace per-day query loops with one ranged query.
   - Tests for each.
-- [ ] **J13 More / Settings / About.** Steps:
+- [x] **J13 More / Settings / About.** Steps:
   - Language, theme (system/light/dark), notification/exact-alarm/battery buttons, backup/restore.
   - About: version, build stamp, CC BY credits, licences incl. SIL OFL; privacy text, Help/FAQ, feedback by email.
   - No donation text anywhere (`grep -ri donat lib` is empty).
