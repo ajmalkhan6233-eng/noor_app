@@ -9,7 +9,6 @@ import '../../../core/presentation/widgets/section_header.dart';
 import '../../../l10n/generated/app_localizations.dart';
 import '../logic/settings_cubit/settings_cubit.dart';
 import '../logic/settings_cubit/settings_state.dart';
-import 'widgets/about_donate_section.dart';
 import 'widgets/adhan_sound_section.dart';
 import 'widgets/advanced_timing_section.dart';
 import 'widgets/battery_optimization_section.dart';
@@ -93,7 +92,6 @@ class _SettingsView extends StatelessWidget {
                   SectionHeader(l10n.languageSectionHeader),
                   const AppCard(child: LanguageSection()),
                   const SizedBox(height: 24),
-                  const AboutDonateSection(),
                 ],
               ),
             ],

@@ -15,6 +15,7 @@ import 'package:flutter/material.dart';
 import '../../data/surah_audio_download_service.dart';
 import '../../data/surah_audio_player.dart';
 import '../../../../core/constants/app_color_tokens.dart';
+import '../../../../l10n/generated/app_localizations.dart';
 
 enum _AudioAvailability { checking, bundledOrDownloaded, downloadable }
 
@@ -94,12 +95,12 @@ class _SurahAudioButtonState extends State<SurahAudioButton> {
       ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(e.message)));
     } catch (_) {
       if (!mounted) return;
-      const message = 'Download failed. Please try again.';
+      final message = AppLocalizations.of(context)!.downloadFailedRetry;
       setState(() {
         _downloadProgress = null;
         _error = message;
       });
-      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text(message)));
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(message)));
     }
   }
 

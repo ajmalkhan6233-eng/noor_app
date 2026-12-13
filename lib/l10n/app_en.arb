@@ -192,8 +192,6 @@
   "playPreviewHint": "Double tap to play",
   "stopPreviewHint": "Double tap to stop",
   "aboutNoorSemanticLabel": "About noor",
-  "donateLabel": "Donate",
-  "donateHint": "Double tap for ways to support this project",
   "supportNoorTitle": "Support noor",
   "supportNoorMessage": "noor is offline and ad-free — always. If you would like to support its development, details are on the project page. JazakAllahu khairan.",
 
@@ -554,5 +552,19 @@
   "progressStreakSemantics": "Current streak {days} days",
   "@progressStreakSemantics": {"placeholders": {"days": {"type": "int"}}},
   "progressNextBadge": "Next badge at {days} days",
-  "@progressNextBadge": {"placeholders": {"days": {"type": "int"}}}
+  "@progressNextBadge": {"placeholders": {"days": {"type": "int"}}},
+  "nextPrayerInLabel": "Next prayer in",
+  "offLabel": "Off",
+  "couldNotOpenPlayStore": "Could not open the Play Store.",
+  "checkForUpdateLabel": "Check for update",
+  "advancedTimingLabel": "Advanced timing",
+  "privacyPolicyTitle": "Privacy Policy",
+  "backupAndRestoreTitle": "Backup & Restore",
+  "yourNameOnDevice": "Your name (kept on this device only)",
+  "progressTitle": "Progress",
+  "fullQuranTitle": "The Full Quran",
+  "downloadFailedRetry": "Download failed. Please try again.",
+  "sendFeedbackTitle": "Send Feedback",
+  "couldNotOpenApp": "Couldn't open {appName} — is it installed?",
+  "@couldNotOpenApp": {"placeholders": {"appName": {"type": "String"}}}
 }

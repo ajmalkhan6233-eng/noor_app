@@ -7,8 +7,10 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:noor/core/haptics/haptic_service.dart';
+import 'package:noor/l10n/generated/app_localizations.dart';
 import 'package:noor/features/prayer_tracker/presentation/widgets/profile_name_card.dart';
 import 'package:noor/features/settings/logic/settings_cubit/settings_cubit.dart';
 
@@ -30,6 +32,13 @@ class _FakeHapticService implements HapticService {
 
 Widget _wrap(Widget child) {
   return MaterialApp(
+    localizationsDelegates: const [
+      AppLocalizations.delegate,
+      GlobalMaterialLocalizations.delegate,
+      GlobalWidgetsLocalizations.delegate,
+      GlobalCupertinoLocalizations.delegate,
+    ],
+    supportedLocales: AppLocalizations.supportedLocales,
     home: Scaffold(body: BlocProvider(create: (_) => SettingsCubit(), child: child)),
   );
 }

@@ -8,6 +8,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../../../../core/constants/app_color_tokens.dart';
 import '../../../../core/constants/app_typography.dart';
+import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../core/haptics/haptic_service.dart';
 import '../../../../core/utils/semantics_helpers.dart';
 
@@ -19,6 +20,7 @@ class CheckUpdateRow extends StatelessWidget {
   Future<void> _open(BuildContext context) async {
     const HapticService().tap();
     final messenger = ScaffoldMessenger.of(context);
+    final couldNotOpen = AppLocalizations.of(context)!.couldNotOpenPlayStore;
     final uris = [
       Uri.parse('market://details?id=$_packageId'),
       Uri.parse('https://play.google.com/store/apps/details?id=$_packageId'),
@@ -29,14 +31,14 @@ class CheckUpdateRow extends StatelessWidget {
       } catch (_) {}
     }
     messenger.showSnackBar(
-      const SnackBar(content: Text('Could not open the Play Store.')),
+      SnackBar(content: Text(couldNotOpen)),
     );
   }
 
   @override
   Widget build(BuildContext context) {
     return SemanticButton(
-      label: 'Check for update',
+      label: AppLocalizations.of(context)!.checkForUpdateLabel,
       hint: 'Double tap to open noor on the Play Store',
       onTap: () => _open(context),
       child: Padding(
@@ -45,7 +47,7 @@ class CheckUpdateRow extends StatelessWidget {
           children: [
             Icon(Icons.system_update_outlined, color: context.colors.ink),
             const SizedBox(width: 12),
-            Text('Check for update', style: AppTypography.body(context.colors.ink)),
+            Text(AppLocalizations.of(context)!.checkForUpdateLabel, style: AppTypography.body(context.colors.ink)),
           ],
         ),
       ),

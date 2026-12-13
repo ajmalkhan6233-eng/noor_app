@@ -2,7 +2,7 @@
 //
 // WhatsApp/email handoff for feedback — an OS-level app handoff
 // (url_launcher opening wa.me/mailto:), not a network call this app
-// makes itself. The donation screen it used to sit beside was removed
+// makes itself.
 // on 2026-11-19: Noor asks for nothing.
 
 import 'package:flutter/material.dart';
@@ -10,6 +10,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../../../core/constants/app_typography.dart';
 import '../../../core/utils/semantics_helpers.dart';
+import '../../../l10n/generated/app_localizations.dart';
 import '../data/developer_contact.dart';
 import '../../../core/constants/app_color_tokens.dart';
 import '../../../core/constants/corner_radius.dart';
@@ -48,7 +49,7 @@ class SendFeedbackScreen extends StatelessWidget {
 
   void _showCantOpen(BuildContext context, String appName) {
     ScaffoldMessenger.of(context).showSnackBar(
-      SnackBar(content: Text("Couldn't open $appName — is it installed?")),
+      SnackBar(content: Text(AppLocalizations.of(context)!.couldNotOpenApp(appName))),
     );
   }
 
@@ -58,7 +59,7 @@ class SendFeedbackScreen extends StatelessWidget {
       backgroundColor: context.colors.paper,
       appBar: AppBar(
         backgroundColor: context.colors.paper,
-        title: Text('Send Feedback', style: AppTypography.body(context.colors.ink)),
+        title: Text(AppLocalizations.of(context)!.sendFeedbackTitle, style: AppTypography.body(context.colors.ink)),
         iconTheme: IconThemeData(color: context.colors.gold),
       ),
       body: SingleChildScrollView(

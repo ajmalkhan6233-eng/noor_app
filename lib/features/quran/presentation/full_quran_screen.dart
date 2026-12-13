@@ -16,6 +16,7 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import '../../../l10n/generated/app_localizations.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../core/presentation/widgets/reading_position_tracker.dart';
@@ -78,7 +79,7 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
       appBar: AppBar(
         backgroundColor: context.colors.paper,
         elevation: 0,
-        title: const Text('The Full Quran'),
+        title: Text(AppLocalizations.of(context)!.fullQuranTitle),
       ),
       body: Padding(
         padding: const EdgeInsets.all(16),

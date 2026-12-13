@@ -1030,18 +1030,6 @@ abstract class AppLocalizations {
   /// **'About noor'**
   String get aboutNoorSemanticLabel;
 
-  /// No description provided for @donateLabel.
-  ///
-  /// In en, this message translates to:
-  /// **'Donate'**
-  String get donateLabel;
-
-  /// No description provided for @donateHint.
-  ///
-  /// In en, this message translates to:
-  /// **'Double tap for ways to support this project'**
-  String get donateHint;
-
   /// No description provided for @supportNoorTitle.
   ///
   /// In en, this message translates to:
@@ -2171,12 +2159,6 @@ abstract class AppLocalizations {
   /// **'Quran text size'**
   String get settingsQuranTextSize;
 
-  /// No description provided for @settingsRichVisuals.
-  ///
-  /// In en, this message translates to:
-  /// **'Rich visuals'**
-  String get settingsRichVisuals;
-
   /// No description provided for @zakatNisabBasisLabel.
   ///
   /// In en, this message translates to:
@@ -2212,6 +2194,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Zakat is due on wealth held for one full lunar year (hawl). Under debts, enter only what you must pay now. Scholars differ on which nisab to use and on adding gold and silver together, so please confirm with your local scholar (ACJU: +94 117 490 490).'**
   String get zakatRulesNote;
+
+  /// No description provided for @settingsRichVisuals.
+  ///
+  /// In en, this message translates to:
+  /// **'Rich visuals'**
+  String get settingsRichVisuals;
 
   /// No description provided for @settingsRichVisualsHint.
   ///
@@ -2896,6 +2884,84 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Next badge at {days} days'**
   String progressNextBadge(int days);
+
+  /// No description provided for @nextPrayerInLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Next prayer in'**
+  String get nextPrayerInLabel;
+
+  /// No description provided for @offLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Off'**
+  String get offLabel;
+
+  /// No description provided for @couldNotOpenPlayStore.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not open the Play Store.'**
+  String get couldNotOpenPlayStore;
+
+  /// No description provided for @checkForUpdateLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Check for update'**
+  String get checkForUpdateLabel;
+
+  /// No description provided for @advancedTimingLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Advanced timing'**
+  String get advancedTimingLabel;
+
+  /// No description provided for @privacyPolicyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy Policy'**
+  String get privacyPolicyTitle;
+
+  /// No description provided for @backupAndRestoreTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Backup & Restore'**
+  String get backupAndRestoreTitle;
+
+  /// No description provided for @yourNameOnDevice.
+  ///
+  /// In en, this message translates to:
+  /// **'Your name (kept on this device only)'**
+  String get yourNameOnDevice;
+
+  /// No description provided for @progressTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Progress'**
+  String get progressTitle;
+
+  /// No description provided for @fullQuranTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'The Full Quran'**
+  String get fullQuranTitle;
+
+  /// No description provided for @downloadFailedRetry.
+  ///
+  /// In en, this message translates to:
+  /// **'Download failed. Please try again.'**
+  String get downloadFailedRetry;
+
+  /// No description provided for @sendFeedbackTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Send Feedback'**
+  String get sendFeedbackTitle;
+
+  /// No description provided for @couldNotOpenApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t open {appName} — is it installed?'**
+  String couldNotOpenApp(String appName);
 }
 
 class _AppLocalizationsDelegate

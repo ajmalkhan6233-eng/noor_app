@@ -557,13 +557,6 @@ class AppLocalizationsTa extends AppLocalizations {
   String get aboutNoorSemanticLabel => 'நூர் பற்றி';
 
   @override
-  String get donateLabel => 'நன்கொடை';
-
-  @override
-  String get donateHint =>
-      'இந்த திட்டத்தை ஆதரிக்கும் வழிகளுக்கு இருமுறை தட்டவும்';
-
-  @override
   String get supportNoorTitle => 'நூரை ஆதரிக்கவும்';
 
   @override
@@ -1211,23 +1204,16 @@ class AppLocalizationsTa extends AppLocalizations {
   String get settingsQuranTextSize => 'Quran text size';
 
   @override
-  String get settingsRichVisuals => 'Rich visuals';
+  String get zakatNisabBasisLabel => 'Nisab based on';
 
   @override
-  String get zakatNisabBasisLabel =>
-      'Nisab based on';
+  String get zakatNisabBasisLowest => 'Lower of the two';
 
   @override
-  String get zakatNisabBasisLowest =>
-      'Lower of the two';
+  String get zakatNisabBasisGold => 'Gold';
 
   @override
-  String get zakatNisabBasisGold =>
-      'Gold';
-
-  @override
-  String get zakatNisabBasisSilver =>
-      'Silver';
+  String get zakatNisabBasisSilver => 'Silver';
 
   @override
   String get zakatMissingPriceNote =>
@@ -1236,6 +1222,9 @@ class AppLocalizationsTa extends AppLocalizations {
   @override
   String get zakatRulesNote =>
       'Zakat is due on wealth held for one full lunar year (hawl). Under debts, enter only what you must pay now. Scholars differ on which nisab to use and on adding gold and silver together, so please confirm with your local scholar (ACJU: +94 117 490 490).';
+
+  @override
+  String get settingsRichVisuals => 'Rich visuals';
 
   @override
   String get settingsRichVisualsHint =>
@@ -1646,5 +1635,46 @@ class AppLocalizationsTa extends AppLocalizations {
   @override
   String progressNextBadge(int days) {
     return 'Next badge at $days days';
+  }
+
+  @override
+  String get nextPrayerInLabel => 'Next prayer in';
+
+  @override
+  String get offLabel => 'Off';
+
+  @override
+  String get couldNotOpenPlayStore => 'Could not open the Play Store.';
+
+  @override
+  String get checkForUpdateLabel => 'Check for update';
+
+  @override
+  String get advancedTimingLabel => 'Advanced timing';
+
+  @override
+  String get privacyPolicyTitle => 'Privacy Policy';
+
+  @override
+  String get backupAndRestoreTitle => 'Backup & Restore';
+
+  @override
+  String get yourNameOnDevice => 'Your name (kept on this device only)';
+
+  @override
+  String get progressTitle => 'Progress';
+
+  @override
+  String get fullQuranTitle => 'The Full Quran';
+
+  @override
+  String get downloadFailedRetry => 'Download failed. Please try again.';
+
+  @override
+  String get sendFeedbackTitle => 'Send Feedback';
+
+  @override
+  String couldNotOpenApp(String appName) {
+    return 'Couldn\'t open $appName — is it installed?';
   }
 }

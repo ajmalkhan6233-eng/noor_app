@@ -64,7 +64,7 @@ class _TasbihView extends StatelessWidget {
           ),
           Expanded(
             child: BlocConsumer<TasbihCubit, TasbihState>(
-              // Milestone haptics stay; the donation nudge was removed
+              // Milestone haptics stay.
               // (2026-11-19).
               listener: (context, state) {},
               builder: (context, state) {

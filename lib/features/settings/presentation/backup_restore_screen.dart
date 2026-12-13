@@ -10,6 +10,7 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
+import '../../../l10n/generated/app_localizations.dart';
 
 import '../../../core/backup/backup_crypto.dart';
 import '../../../core/backup/backup_file_service.dart';
@@ -83,7 +84,7 @@ class _BackupRestoreScreenState extends State<BackupRestoreScreen> {
       backgroundColor: context.colors.paper,
       appBar: AppBar(
         backgroundColor: context.colors.paper,
-        title: Text('Backup & Restore', style: AppTypography.body(context.colors.ink)),
+        title: Text(AppLocalizations.of(context)!.backupAndRestoreTitle, style: AppTypography.body(context.colors.ink)),
         iconTheme: IconThemeData(color: context.colors.gold),
       ),
       body: Padding(

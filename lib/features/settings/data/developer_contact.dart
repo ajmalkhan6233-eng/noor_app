@@ -1,6 +1,6 @@
 // Bismillahir Rahmanir Raheem — watermark: ALLAH
 //
-// Where "Send Feedback" goes. Moved here when the donation screen was
+// Where "Send Feedback" goes.
 // removed (2026-11-19): Noor asks for nothing; feedback only.
 
 abstract final class DeveloperContact {

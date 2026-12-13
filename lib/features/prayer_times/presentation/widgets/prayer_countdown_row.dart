@@ -20,6 +20,7 @@ import 'package:flutter/material.dart';
 import '../../../../core/constants/app_typography.dart';
 import '../../../../core/presentation/motion/motion.dart';
 import '../../../../core/constants/app_color_tokens.dart';
+import '../../../../l10n/generated/app_localizations.dart';
 import 'current_time_chip.dart';
 
 class PrayerCountdownRow extends StatelessWidget {
@@ -75,7 +76,7 @@ class PrayerCountdownRow extends StatelessWidget {
           style: AppTypography.heroDisplay(context.colors.gold).copyWith(fontWeight: FontWeight.w600),
         ),
         const SizedBox(height: 2),
-        Text('Next prayer in', style: _labelStyle(context.colors.sage)),
+        Text(AppLocalizations.of(context)!.nextPrayerInLabel, style: _labelStyle(context.colors.sage)),
         const SizedBox(height: 6),
         _countdownText(context, countdown),
         const SizedBox(height: 18),

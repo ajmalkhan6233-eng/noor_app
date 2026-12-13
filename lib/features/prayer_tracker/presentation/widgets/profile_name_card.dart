@@ -11,6 +11,7 @@
 // double-fires for a single save.
 
 import 'package:flutter/material.dart';
+import '../../../../l10n/generated/app_localizations.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../core/constants/app_color_tokens.dart';
@@ -81,7 +82,7 @@ class _ProfileNameCardState extends State<ProfileNameCard> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text('Your name (kept on this device only)', style: AppTypography.caption(context.colors.sage)),
+              Text(AppLocalizations.of(context)!.yourNameOnDevice, style: AppTypography.caption(context.colors.sage)),
               const SizedBox(height: 8),
               TextField(
                 controller: _nameController,

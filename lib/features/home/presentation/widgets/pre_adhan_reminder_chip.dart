@@ -13,6 +13,7 @@ import '../../../settings/logic/settings_cubit/settings_cubit.dart';
 import 'home_quick_toggle_pill.dart';
 import '../../../../core/constants/app_color_tokens.dart';
 import '../../../../core/constants/app_typography.dart';
+import '../../../../l10n/generated/app_localizations.dart';
 
 class PreAdhanReminderChip extends StatelessWidget {
   const PreAdhanReminderChip({super.key, required this.on, required this.minutes});
@@ -45,7 +46,7 @@ class PreAdhanReminderChip extends StatelessWidget {
           ),
         PopupMenuItem(
           value: -1,
-          child: Text('Off', style: AppTypography.body(context.colors.sage)),
+          child: Text(AppLocalizations.of(context)!.offLabel, style: AppTypography.body(context.colors.sage)),
         ),
       ],
       child: Semantics(

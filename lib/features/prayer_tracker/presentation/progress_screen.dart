@@ -9,6 +9,7 @@
 // widgets/weekly_pattern_row.dart for the new pieces.
 
 import 'package:flutter/material.dart';
+import '../../../l10n/generated/app_localizations.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../settings/data/settings_repository.dart';
@@ -106,7 +107,7 @@ class _ProgressScreenState extends State<ProgressScreen> {
                       name: name,
                       onEdit: () => setState(() => _editingName = true),
                     )
-                  : const Text('Progress'),
+                  : Text(AppLocalizations.of(context)!.progressTitle),
             ),
             body: _loading
                 ? Center(child: CircularProgressIndicator(color: context.colors.gold))

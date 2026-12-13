@@ -83,7 +83,7 @@ class MoreScreen extends StatelessWidget {
         label: l10n.aboutLabel,
         builder: (_) => const AboutScreen(),
       ),
-      // Support/donate tile removed 2026-11-19 (Play payments policy;
+      // Support tile removed 2026-11-19 (Play payments policy;
       // Noor asks for nothing).
       // Hajj/Umrah/pilgrimage guide feature is cut from v1 and its
       // source was removed entirely (2026-08-26) — see CLAUDE.md's

@@ -13,6 +13,7 @@
 // absolute claim standing.
 
 import 'package:flutter/material.dart';
+import '../../../l10n/generated/app_localizations.dart';
 
 import '../../../core/constants/app_typography.dart';
 import '../../../core/presentation/widgets/app_card.dart';
@@ -26,7 +27,7 @@ class PrivacyPolicyScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: context.colors.paper,
-      appBar: AppBar(title: const Text('Privacy Policy')),
+      appBar: AppBar(title: Text(AppLocalizations.of(context)!.privacyPolicyTitle)),
       body: ListView(
         padding: const EdgeInsets.all(24),
         children: [
