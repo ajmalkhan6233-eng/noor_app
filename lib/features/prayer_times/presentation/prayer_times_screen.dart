@@ -5,9 +5,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../core/constants/app_spacing.dart';
 import '../../../core/constants/app_typography.dart';
-import '../../../core/presentation/motion/staggered_fade_in.dart';
 import '../../../core/presentation/widgets/collapsing_scaffold.dart';
-import '../../../core/presentation/widgets/glow_hero_title.dart';
 import '../../../l10n/generated/app_localizations.dart';
 import '../../prayer_tracker/presentation/widgets/prayer_tracker_card.dart';
 import '../../settings/logic/settings_cubit/settings_cubit.dart';
@@ -57,10 +55,7 @@ class PrayerTimesScreen extends StatelessWidget {
         // this is the exact same font/size/glow as Azkar's title
         // (2026-09-15, direct feedback: Prayer Times' title read far
         // too large next to Azkar's).
-        largeTitle: GlowHeroTitle(
-          l10n.prayerTimesScreenTitle,
-          color: context.colors.goldMuted,
-        ),
+
         transparentBody: true,
         actions: [
           Semantics(
@@ -77,25 +72,25 @@ class PrayerTimesScreen extends StatelessWidget {
         slivers: [
           SliverPadding(
             padding: const EdgeInsets.all(AppSpacing.screenHorizontal),
-            sliver: SliverToBoxAdapter(
-              child: StaggeredFadeIn(
-                children: [
-                  _buildResult(context, state),
-                  if (state.result is PrayerTimesComputed) ...[
-                    const SizedBox(height: 16),
-                    SuhoorIftarRow(times: state.result as PrayerTimesComputed),
-                  ],
+            sliver:           SliverToBoxAdapter(
+            child: Column(
+              children: [
+                _buildResult(context, state),
+                if (state.result is PrayerTimesComputed) ...[
                   const SizedBox(height: 16),
-                  PrayerTrackerCard(
-                    todayTimes: state.result is PrayerTimesComputed
-                        ? state.result as PrayerTimesComputed
-                        : null,
-                  ),
-                  const SizedBox(height: 16),
-                  _activeSettingsCaption(context, state.settings),
+                  SuhoorIftarRow(times: state.result as PrayerTimesComputed),
                 ],
-              ),
+                const SizedBox(height: 16),
+                PrayerTrackerCard(
+                  todayTimes: state.result is PrayerTimesComputed
+                      ? state.result as PrayerTimesComputed
+                      : null,
+                ),
+                const SizedBox(height: 16),
+                _activeSettingsCaption(context, state.settings),
+              ],
             ),
+          ),
           ),
         ],
       ),

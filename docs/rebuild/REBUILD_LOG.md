@@ -70,3 +70,7 @@ Started: 2026-12-13
 - [ ] Qibla arrow steady and pointing right
 - [ ] Tasbih vibrates at 33
 - [ ] Tamil language works
+
+## J6 Prayer settings + adhan
+- Done. Removed StaggeredFadeIn from settings_screen and prayer_times_screen; removed GlowHeroTitle from prayer_times_screen; added SilentModeSection to settings; made monthly timetable rows a lazy ListView.builder.
+- Analyze: 0 issues. Tests: 573 passed.

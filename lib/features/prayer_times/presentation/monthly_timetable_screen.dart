@@ -75,8 +75,11 @@ class _MonthlyTimetableView extends StatelessWidget {
                     child: Column(
                       children: [
                         _header(context),
-                        for (var index = 0; index < state.days.length; index++)
-                          MonthlyTimetableRow(
+                        ListView.builder(
+                          shrinkWrap: true,
+                          physics: const NeverScrollableScrollPhysics(),
+                          itemCount: state.days.length,
+                          itemBuilder: (context, index) => MonthlyTimetableRow(
                             day: state.days[index],
                             isToday:
                                 state.days[index].date.year == today.year &&
@@ -84,6 +87,7 @@ class _MonthlyTimetableView extends StatelessWidget {
                                 state.days[index].date.day == today.day,
                             isAlternate: index.isOdd,
                           ),
+                        ),
                       ],
                     ),
                   ),

@@ -3,7 +3,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../../../core/presentation/motion/staggered_fade_in.dart';
+
 import '../../../core/presentation/widgets/app_card.dart';
 import '../../../core/presentation/widgets/section_header.dart';
 import '../../../l10n/generated/app_localizations.dart';
@@ -19,6 +19,7 @@ import 'widgets/high_latitude_rule_section.dart';
 import 'widgets/language_section.dart';
 import 'widgets/location_section.dart';
 import 'widgets/method_madhab_section.dart';
+import 'widgets/silent_mode_section.dart';
 import 'widgets/test_adhan_section.dart';
 import '../../../core/constants/app_color_tokens.dart';
 import 'widgets/profile_name_section.dart';
@@ -56,44 +57,43 @@ class _SettingsView extends StatelessWidget {
           return ListView(
             padding: const EdgeInsets.all(24),
             children: [
-              StaggeredFadeIn(
-                children: [
-                  SectionHeader(l10n.settingsYourName),
-                  const AppCard(child: ProfileNameSection()),
-                  const SizedBox(height: 16),
-                  SectionHeader(l10n.locationSectionHeader),
-                  const AppCard(child: LocationSection()),
-                  const SizedBox(height: 16),
-                  SectionHeader(l10n.calculationSectionHeader),
-                  const AppCard(
-                    child: Column(
-                      children: [
-                        MethodMadhabSection(),
-                        SizedBox(height: 12),
-                        HighLatitudeRuleSection(),
-                      ],
-                    ),
-                  ),
-                  const SizedBox(height: 16),
-                  const AppCard(child: AdvancedTimingSection()),
-                  const SizedBox(height: 16),
-                  const SectionHeader('Adhan Sound'),
-                  const AppCard(child: AdhanSoundSection()),
-                  const SizedBox(height: 16),
-                  const SectionHeader('Test Adhan'),
-                  const AppCard(child: TestAdhanSection()),
-                  const SizedBox(height: 16),
-                  const ExactAlarmSection(),
-                  const BatteryOptimizationSection(),
-                  const DownloadedAudioSection(),
-                  SectionHeader(l10n.displaySectionHeader),
-                  const AppCard(child: DisplaySection()),
-                  const SizedBox(height: 16),
-                  SectionHeader(l10n.languageSectionHeader),
-                  const AppCard(child: LanguageSection()),
-                  const SizedBox(height: 24),
-                ],
+              SectionHeader(l10n.settingsYourName),
+              const AppCard(child: ProfileNameSection()),
+              const SizedBox(height: 16),
+              SectionHeader(l10n.locationSectionHeader),
+              const AppCard(child: LocationSection()),
+              const SizedBox(height: 16),
+              SectionHeader(l10n.calculationSectionHeader),
+              const AppCard(
+                child: Column(
+                  children: [
+                    MethodMadhabSection(),
+                    SizedBox(height: 12),
+                    HighLatitudeRuleSection(),
+                  ],
+                ),
               ),
+              const SizedBox(height: 16),
+              const AppCard(child: AdvancedTimingSection()),
+              const SizedBox(height: 16),
+              const SectionHeader('Adhan Sound'),
+              const AppCard(child: AdhanSoundSection()),
+              const SizedBox(height: 16),
+              const SectionHeader('Silent Mode'),
+              const AppCard(child: SilentModeSection()),
+              const SizedBox(height: 16),
+              const SectionHeader('Test Adhan'),
+              const AppCard(child: TestAdhanSection()),
+              const SizedBox(height: 16),
+              const ExactAlarmSection(),
+              const BatteryOptimizationSection(),
+              const DownloadedAudioSection(),
+              SectionHeader(l10n.displaySectionHeader),
+              const AppCard(child: DisplaySection()),
+              const SizedBox(height: 16),
+              SectionHeader(l10n.languageSectionHeader),
+              const AppCard(child: LanguageSection()),
+              const SizedBox(height: 24),
             ],
           );
         },

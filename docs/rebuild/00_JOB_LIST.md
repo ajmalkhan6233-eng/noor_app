@@ -2,7 +2,7 @@
 <!-- If the next line says PAUSE, stop and wait. Ajmal or Claude removes it to resume. -->
 RUN
 
-# NEXT JOB: J4 Onboarding
+# NEXT JOB: J7 Quran
 (Do ONLY the job named on the line above. When it is green, tick it, change this line to the next unticked job, push, and continue.)
 
 ## RESUME NOTE (Claude, 13 Dec 19:30) — read first, it overrides the job order below
@@ -52,7 +52,7 @@ Rules for every job:
   - 6 times with iqamah and per-prayer adhan bells.
   - Gregorian + Hijri date, refreshed after midnight; ayah of the day.
   - Tests: no ticker after settle; midnight rollover; light/dark; 200% text with no overflow.
-- [ ] **J6 Prayer settings + adhan.** Steps:
+- [x] **J6 Prayer settings + adhan.** Steps:
   - Method (default ACJU match), madhab, offsets, iqamath, reciter preview (native channel), Silent Mode, monthly timetable (lazy list).
   - Keep the notification engine: 14-day horizon, WorkManager daily refresh, boot restore, exact-alarm heads-up.
   - Tests: scheduling uses exact mode; switching a prayer off cancels it.
