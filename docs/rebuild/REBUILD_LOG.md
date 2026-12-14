@@ -95,3 +95,9 @@ Started: 2026-12-13
 ## J11 Zakat
 - Done. Comma-safe parser, nisab basis choice, result card, missing-price heads-up, remembered prices.
 - Analyze: 0 issues. Tests: zakat tests passed locally (18).
+
+## J12 Calendar + tracker
+- Done. Hijri month grid with user offset (SettingsRepository.hijriOffsetDays); Sri Lankan holidays via sriLankaHolidaysOn (day cell + detail sheet); reminders with real notifications (CalendarReminderCubit → NotificationService.scheduleCalendarReminder).
+- Tracker: today's 5 ticks gated by prayer_tick_guard (canTickPrayer); fasting toggle; 7-day/progress view via historyForRange (grouped queries, no per-day loops); streaks via completionCountsByDay/fastingDates.
+- Analyze: 0 issues. Tests: calendar + prayer_tracker suites all passed locally (89 tests).
+- UNVERIFIED: reminder notification delivery on device; Sri Lanka holiday dataset partial (2026 only).

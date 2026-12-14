@@ -2,7 +2,7 @@
 <!-- If the next line says PAUSE, stop and wait. Ajmal or Claude removes it to resume. -->
 RUN
 
-# NEXT JOB: J12 Calendar + tracker
+# NEXT JOB: J15 Clean-up
 (Do ONLY the job named on the line above. When it is green, tick it, change this line to the next unticked job, push, and continue.)
 
 ## RESUME NOTE (Claude, 13 Dec 19:30) — read first, it overrides the job order below
@@ -76,7 +76,7 @@ Rules for every job:
 - [x] **J11 Zakat.** Steps:
   - Comma-safe inputs, nisab basis choice, result, rules note, missing-price heads-up.
   - Tests at and around nisab.
-- [ ] **J12 Calendar + tracker.** Steps:
+- [x] **J12 Calendar + tracker.** Steps:
   - Hijri month with offset + Sri Lanka holidays + reminders (real notifications).
   - Tracker: today's 5 ticks (tick guard), fasting, simple 7-day view. Replace per-day query loops with one ranged query.
   - Tests for each.
