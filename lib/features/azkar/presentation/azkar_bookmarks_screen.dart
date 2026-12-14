@@ -9,7 +9,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../../../core/presentation/motion/staggered_fade_in.dart';
 import '../../../core/presentation/widgets/empty_state.dart';
 import '../../../l10n/generated/app_localizations.dart';
 import '../../settings/logic/settings_cubit/settings_cubit.dart';
@@ -57,12 +56,8 @@ class _AzkarBookmarksScreenState extends State<AzkarBookmarksScreen> {
                   final fontScale = settingsState.settings.arabicFontScale;
                   return ListView(
                     children: [
-                      StaggeredFadeIn(
-                        children: [
-                          for (final item in state.bookmarkedItems)
-                            AzkarItemTile(item: item, fontScale: fontScale),
-                        ],
-                      ),
+                      for (final item in state.bookmarkedItems)
+                        AzkarItemTile(item: item, fontScale: fontScale),
                     ],
                   );
                 },

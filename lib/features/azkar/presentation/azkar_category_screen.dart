@@ -8,7 +8,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../../../core/presentation/motion/staggered_fade_in.dart';
 import '../../settings/logic/settings_cubit/settings_cubit.dart';
 import '../../settings/logic/settings_cubit/settings_state.dart';
 import '../data/azkar_category.dart';
@@ -66,12 +65,8 @@ class _AzkarCategoryScreenState extends State<AzkarCategoryScreen> {
                   final fontScale = settingsState.settings.arabicFontScale;
                   return ListView(
                     children: [
-                      StaggeredFadeIn(
-                        children: [
-                          for (final item in state.items)
-                            AzkarItemTile(item: item, fontScale: fontScale),
-                        ],
-                      ),
+                      for (final item in state.items)
+                        AzkarItemTile(item: item, fontScale: fontScale),
                     ],
                   );
                 },

@@ -4,7 +4,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../core/constants/app_spacing.dart';
-import '../../../core/presentation/motion/staggered_fade_in.dart';
 import '../../../core/presentation/widgets/app_card.dart';
 import '../../../l10n/generated/app_localizations.dart';
 import 'azkar_category_screen.dart';
@@ -93,28 +92,24 @@ class _AzkarScreenState extends State<AzkarScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              StaggeredFadeIn(
-                children: [
-                  AzkarHeader(title: AppLocalizations.of(context)!.azkarScreenTitle),
-                  AppCard(
-                    child: TextField(
-                      style: AppTypography.body(context.colors.ink),
-                      decoration: InputDecoration(
-                        prefixIcon: Icon(Icons.search, color: context.colors.sage),
-                        hintText: 'Search duas, e.g. "sleep"',
-                        hintMaxLines: 1,
-                        hintStyle: TextStyle(
-                          color: context.colors.ink.withValues(alpha: 0.6),
-                          fontSize: AppTypography.captionSize,
-                          fontWeight: FontWeight.w500,
-                        ),
-                        border: InputBorder.none,
-                        isDense: true,
-                      ),
-                      onChanged: _search,
+              AzkarHeader(title: AppLocalizations.of(context)!.azkarScreenTitle),
+              AppCard(
+                child: TextField(
+                  style: AppTypography.body(context.colors.ink),
+                  decoration: InputDecoration(
+                    prefixIcon: Icon(Icons.search, color: context.colors.sage),
+                    hintText: 'Search duas, e.g. "sleep"',
+                    hintMaxLines: 1,
+                    hintStyle: TextStyle(
+                      color: context.colors.ink.withValues(alpha: 0.6),
+                      fontSize: AppTypography.captionSize,
+                      fontWeight: FontWeight.w500,
                     ),
+                    border: InputBorder.none,
+                    isDense: true,
                   ),
-                ],
+                  onChanged: _search,
+                ),
               ),
               const SizedBox(height: 16),
               Expanded(

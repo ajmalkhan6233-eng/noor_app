@@ -10,7 +10,6 @@
 
 import 'package:flutter/material.dart';
 
-import '../../../../core/effects/particle_burst.dart';
 import '../../../../core/utils/semantics_helpers.dart';
 import '../../../../core/constants/app_color_tokens.dart';
 import '../../../../core/constants/app_typography.dart';
@@ -34,14 +33,6 @@ class AzkarCounterButton extends StatefulWidget {
 }
 
 class _AzkarCounterButtonState extends State<AzkarCounterButton> {
-  @override
-  void didUpdateWidget(AzkarCounterButton oldWidget) {
-    super.didUpdateWidget(oldWidget);
-    if (widget.done && !oldWidget.done) {
-      ParticleBurst.play(context, intensity: 0.35);
-    }
-  }
-
   @override
   Widget build(BuildContext context) {
     return SemanticButton(

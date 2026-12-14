@@ -2,7 +2,7 @@
 <!-- If the next line says PAUSE, stop and wait. Ajmal or Claude removes it to resume. -->
 RUN
 
-# NEXT JOB: J8 Duas
+# NEXT JOB: J9 Tasbih
 (Do ONLY the job named on the line above. When it is green, tick it, change this line to the next unticked job, push, and continue.)
 
 ## RESUME NOTE (Claude, 13 Dec 19:30) — read first, it overrides the job order below
@@ -62,7 +62,7 @@ Rules for every job:
   - Full-Quran page reader from the disk cache; download audio for surahs not bundled.
   - Search: normalise Arabic input and a search-only column, plus English. **Never change the displayed Tanzil text.**
   - Tests: SHA-256 check still passes; plain-alef search finds الرحمن; bookmark race; audio prepare/resume with a fake player.
-- [ ] **J8 Duas.** Steps:
+- [x] **J8 Duas.** Steps:
   - Categories, search (the tap opens the item), bookmarks, Arabic + English + reference, from the existing JSON only.
   - Tests: counts unchanged (150 items); search tap works.
 - [ ] **J9 Tasbih.** Steps:

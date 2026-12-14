@@ -78,3 +78,7 @@ Started: 2026-12-13
 ## J7 Quran
 - Done. Removed AnimatedSwitcher/Motion/GlowHeroTitle from quran_screen; removed StaggeredFadeIn from bookmarks and cover; removed CustomPaint ornament from cover.
 - Analyze: 0 issues. Tests: 573 passed.
+
+## J8 Duas
+- Done. Removed StaggeredFadeIn from azkar_category_screen and azkar_bookmarks_screen; replaced GlowHeroTitle with plain Text in azkar_header; removed ParticleBurst.play + import from azkar_counter_button.
+- Analyze: 0 issues. Tests: 573 passed.
