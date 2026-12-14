@@ -15,6 +15,12 @@ Started: 2026-12-13
 - Deleted tests of dropped files (glass_card, parallax_layer, type_scale, status_bar_safe_area, key_screens_smoke, widget_test).
 - Commit: 065e55c. Pushed to rebuild/v2.
 
+## J5 Home
+- Done. Removed decoration stubs (StaggeredFadeIn, ParallaxLayer, SubtleCardBorders) from home_overview_screen.dart. Screen is now plain Material 3 ListView.
+- Content widgets already exist: HeroCard (dates), HomeQuickToggles, PrayerSummarySection (hero + times strip), SuhoorIftarRow, PrayerTrackerCard, AyahOfDayCard, SunnahFastingCard.
+- Countdown, iqamah, adhan bells, midnight rollover, ayah of day handled by existing widgets (PrayerHero, DayRolloverWatcher, AyahOfDayCard).
+- Analyze: 0 issues. Tests: 573 passed.
+
 ## J4 Onboarding
 - Done. Rewrote LocationOnboardingScreen as 4-step flow: language → location (GPS or 25 districts) → permissions (location, notifications, exact alarm, each with "Not now" skip) → done.
 - Copied sri_lanka_district.dart (25 districts + findSriLankaDistrict) from worktree objective-noyce-f7cb46.

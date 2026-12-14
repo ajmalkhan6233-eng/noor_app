@@ -1,24 +1,13 @@
 // Bismillahir Rahmanir Raheem — watermark: ALLAH
 //
-// The Home tab, reordered per the 2026-08-24 live-device review:
-// the date card (see HeroCard), quick Silent Mode/
-// reminder toggles, the astrolabe countdown ring (moved here from
-// Prayer Times, now with the live clock built into it — see
-// PrayerHero), the smart iqamah line, the full prayer-times row,
-// Suhoor/Iftar and the prayer-completion tracker (SuhoorIftarRow +
-// PrayerTrackerCard, duplicated here from Prayer Times as of
-// 2026-09-06, explicit request), Ayah of the Day, then Sunnah Fasting
-// last (moved down twice now per follow-up feedback — from leading
-// the screen originally, to below the checklist, to last). The debug
-// build stamp moved to the About screen — see BuildStampFooter.
+// The Home tab: date card, quick toggles, prayer summary (hero +
+// times strip), Suhoor/Iftar, prayer tracker, Ayah of the Day,
+// Sunnah fasting.
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../core/constants/app_spacing.dart';
-import '../../../core/presentation/motion/staggered_fade_in.dart';
-import '../../../core/presentation/widgets/app_card.dart';
-import '../../../core/presentation/widgets/parallax_layer.dart';
 import '../../prayer_times/data/prayer_times_result.dart';
 import '../../prayer_times/logic/prayer_cubit/prayer_cubit.dart';
 import '../../prayer_times/logic/prayer_cubit/prayer_state.dart';
@@ -57,43 +46,34 @@ class _HomeOverviewScreenState extends State<HomeOverviewScreen> {
           padding: const EdgeInsets.all(AppSpacing.screenHorizontal),
           child: BlocBuilder<SettingsCubit, SettingsState>(
             builder: (context, settingsState) => BlocBuilder<PrayerCubit, PrayerState>(
-              builder: (context, prayerState) => SubtleCardBorders(
-                child: ListView(
+              builder: (context, prayerState) => ListView(
                 controller: _scrollController,
                 children: [
-                  StaggeredFadeIn(
-                    children: [
-                      ParallaxLayer(
-                        controller: _scrollController,
-                        child: HeroCard(
-                          hijriOffsetDays: settingsState.settings.hijriOffsetDays,
-                          profileName: settingsState.settings.profileName,
-                        ),
-                      ),
-                      const SizedBox(height: 8),
-                      const HomeQuickToggles(),
-                      const SizedBox(height: 4),
-                      PrayerSummarySection(state: prayerState, settingsState: settingsState),
-                      if (prayerState.result is PrayerTimesComputed) ...[
-                        const SizedBox(height: 12),
-                        SuhoorIftarRow(times: prayerState.result as PrayerTimesComputed),
-                      ],
-                      const SizedBox(height: 12),
-                      PrayerTrackerCard(
-                        todayTimes: prayerState.result is PrayerTimesComputed
-                            ? prayerState.result as PrayerTimesComputed
-                            : null,
-                      ),
-                      const SizedBox(height: 12),
-                      const AyahOfDayCard(),
-                      const SizedBox(height: 12),
-                      SunnahFastingCard(
-                        hijriOffsetDays: settingsState.settings.hijriOffsetDays,
-                      ),
-                    ],
+                  HeroCard(
+                    hijriOffsetDays: settingsState.settings.hijriOffsetDays,
+                    profileName: settingsState.settings.profileName,
+                  ),
+                  const SizedBox(height: 8),
+                  const HomeQuickToggles(),
+                  const SizedBox(height: 4),
+                  PrayerSummarySection(state: prayerState, settingsState: settingsState),
+                  if (prayerState.result is PrayerTimesComputed) ...[
+                    const SizedBox(height: 12),
+                    SuhoorIftarRow(times: prayerState.result as PrayerTimesComputed),
+                  ],
+                  const SizedBox(height: 12),
+                  PrayerTrackerCard(
+                    todayTimes: prayerState.result is PrayerTimesComputed
+                        ? prayerState.result as PrayerTimesComputed
+                        : null,
+                  ),
+                  const SizedBox(height: 12),
+                  const AyahOfDayCard(),
+                  const SizedBox(height: 12),
+                  SunnahFastingCard(
+                    hijriOffsetDays: settingsState.settings.hijriOffsetDays,
                   ),
                 ],
-                ),
               ),
             ),
           ),

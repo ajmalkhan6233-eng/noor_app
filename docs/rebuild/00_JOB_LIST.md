@@ -47,7 +47,7 @@ Rules for every job:
 - [x] **J4 Onboarding.** Steps:
   - Language, then GPS or one of the 25 districts, then notifications + exact alarm + battery (each explained in one line, asked once), then done.
   - Tests for each step and for "Not now".
-- [ ] **J5 Home.** Steps:
+- [x] **J5 Home.** Steps:
   - Next prayer + countdown (minute ticks, seconds only in the last 60 s).
   - 6 times with iqamah and per-prayer adhan bells.
   - Gregorian + Hijri date, refreshed after midnight; ayah of the day.
