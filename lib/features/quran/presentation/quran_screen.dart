@@ -13,9 +13,7 @@ import 'widgets/quran_import_notice.dart';
 import 'widgets/surah_index.dart';
 import '../../../core/constants/app_color_tokens.dart';
 import '../../../core/constants/app_spacing.dart';
-import '../../../core/presentation/motion/motion.dart';
 import '../../../core/presentation/widgets/dhikr_loading_indicator.dart';
-import '../../../core/presentation/widgets/glow_hero_title.dart';
 
 /// Quran: a front cover, then the surah index and search — or a clear
 /// notice when the feature is disabled (no verified source text on
@@ -47,19 +45,15 @@ class _QuranViewState extends State<_QuranView> {
 
   @override
   Widget build(BuildContext context) {
-    return AnimatedSwitcher(
-      duration: Motion.effective(context, Motion.duration),
-      switchInCurve: Motion.curve,
-      switchOutCurve: Motion.curve,
-      child: _showCover
-          ? QuranCoverScreen(
-              key: const ValueKey('quran-cover'),
-              onEnter: () => setState(() => _showCover = false),
-            )
-          : KeyedSubtree(
-              key: const ValueKey('quran-index'),
-              child: _buildIndex(context),
-            ),
+    if (_showCover) {
+      return QuranCoverScreen(
+        key: const ValueKey('quran-cover'),
+        onEnter: () => setState(() => _showCover = false),
+      );
+    }
+    return KeyedSubtree(
+      key: const ValueKey('quran-index'),
+      child: _buildIndex(context),
     );
   }
 
@@ -99,7 +93,7 @@ class _QuranViewState extends State<_QuranView> {
             Padding(
               padding: const EdgeInsets.only(bottom: 20),
               child: Center(
-                child: GlowHeroTitle(l10n.quranScreenTitle, color: context.colors.goldMuted),
+                child: Text(l10n.quranScreenTitle, style: TextStyle(color: context.colors.goldMuted, fontSize: 24, fontWeight: FontWeight.bold)),
               ),
             ),
             Expanded(

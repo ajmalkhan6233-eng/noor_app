@@ -2,7 +2,7 @@
 <!-- If the next line says PAUSE, stop and wait. Ajmal or Claude removes it to resume. -->
 RUN
 
-# NEXT JOB: J7 Quran
+# NEXT JOB: J8 Duas
 (Do ONLY the job named on the line above. When it is green, tick it, change this line to the next unticked job, push, and continue.)
 
 ## RESUME NOTE (Claude, 13 Dec 19:30) — read first, it overrides the job order below
@@ -56,7 +56,7 @@ Rules for every job:
   - Method (default ACJU match), madhab, offsets, iqamath, reciter preview (native channel), Silent Mode, monthly timetable (lazy list).
   - Keep the notification engine: 14-day horizon, WorkManager daily refresh, boot restore, exact-alarm heads-up.
   - Tests: scheduling uses exact mode; switching a prayer off cancels it.
-- [ ] **J7 Quran.** Steps:
+- [x] **J7 Quran.** Steps:
   - Surah list (lazy); reader; long-press bookmark; last-read resume; optional English line.
   - Audio bar prepared on open; tap-ayah for the 15 timed surahs only.
   - Full-Quran page reader from the disk cache; download audio for surahs not bundled.

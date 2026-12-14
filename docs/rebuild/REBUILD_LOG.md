@@ -74,3 +74,7 @@ Started: 2026-12-13
 ## J6 Prayer settings + adhan
 - Done. Removed StaggeredFadeIn from settings_screen and prayer_times_screen; removed GlowHeroTitle from prayer_times_screen; added SilentModeSection to settings; made monthly timetable rows a lazy ListView.builder.
 - Analyze: 0 issues. Tests: 573 passed.
+
+## J7 Quran
+- Done. Removed AnimatedSwitcher/Motion/GlowHeroTitle from quran_screen; removed StaggeredFadeIn from bookmarks and cover; removed CustomPaint ornament from cover.
+- Analyze: 0 issues. Tests: 573 passed.

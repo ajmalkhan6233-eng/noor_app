@@ -13,9 +13,7 @@ import 'package:flutter/material.dart';
 import '../../../../core/constants/app_color_tokens.dart';
 import '../../../../core/constants/app_strings.dart';
 import '../../../../core/constants/app_typography.dart';
-import '../../../../core/presentation/motion/staggered_fade_in.dart';
 import '../../../../l10n/generated/app_localizations.dart';
-import 'quran_cover_ornament_painter.dart';
 
 class QuranCoverScreen extends StatelessWidget {
   const QuranCoverScreen({super.key, required this.onEnter});
@@ -48,35 +46,33 @@ class QuranCoverScreen extends StatelessWidget {
           color: colors.paper,
           alignment: Alignment.center,
           padding: const EdgeInsets.all(32),
-          child: CustomPaint(
-            painter: QuranCoverOrnamentPainter(gold: colors.gold, cyan: colors.accentSecondary),
-            child: Padding(
-              padding: const EdgeInsets.symmetric(vertical: 56, horizontal: 32),
-              child: StaggeredFadeIn(
-                children: [
-                  Text(
-                    AppStrings.splashGreeting,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(vertical: 56, horizontal: 32),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(
+                  AppStrings.splashGreeting,
+                  textAlign: TextAlign.center,
+                  style: AppTypography.arabic(colors.gold).copyWith(fontSize: AppTypography.arabicLargeSize),
+                ),
+                Padding(
+                  padding: const EdgeInsets.only(top: 24),
+                  child: Text(
+                    l10n.quranScreenTitle,
                     textAlign: TextAlign.center,
-                    style: AppTypography.arabic(colors.gold).copyWith(fontSize: AppTypography.arabicLargeSize),
+                    style: AppTypography.heroDisplay(colors.ink),
                   ),
-                  Padding(
-                    padding: const EdgeInsets.only(top: 24),
-                    child: Text(
-                      l10n.quranScreenTitle,
-                      textAlign: TextAlign.center,
-                      style: AppTypography.heroDisplay(colors.ink),
-                    ),
+                ),
+                Padding(
+                  padding: const EdgeInsets.only(top: 32),
+                  child: Text(
+                    l10n.quranCoverTapToBegin,
+                    textAlign: TextAlign.center,
+                    style: AppTypography.caption(colors.sage),
                   ),
-                  Padding(
-                    padding: const EdgeInsets.only(top: 32),
-                    child: Text(
-                      l10n.quranCoverTapToBegin,
-                      textAlign: TextAlign.center,
-                      style: AppTypography.caption(colors.sage),
-                    ),
-                  ),
-                ],
-              ),
+                ),
+              ],
             ),
           ),
         ),

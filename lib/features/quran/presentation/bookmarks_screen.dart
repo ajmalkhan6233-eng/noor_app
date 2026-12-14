@@ -7,7 +7,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../../../core/presentation/motion/staggered_fade_in.dart';
 import '../../../core/presentation/widgets/app_card.dart';
 import '../../../core/presentation/widgets/empty_state.dart';
 import '../../../core/utils/semantics_helpers.dart';
@@ -39,17 +38,13 @@ class BookmarksScreen extends StatelessWidget {
           return ListView(
             padding: const EdgeInsets.all(24),
             children: [
-              StaggeredFadeIn(
-                children: [
-                  for (var i = 0; i < state.bookmarks.length; i++)
-                    Padding(
-                      padding: EdgeInsets.only(
-                        bottom: i == state.bookmarks.length - 1 ? 0 : 12,
-                      ),
-                      child: _bookmarkTile(context, l10n, state.bookmarks[i]),
-                    ),
-                ],
-              ),
+              for (var i = 0; i < state.bookmarks.length; i++)
+                Padding(
+                  padding: EdgeInsets.only(
+                    bottom: i == state.bookmarks.length - 1 ? 0 : 12,
+                  ),
+                  child: _bookmarkTile(context, l10n, state.bookmarks[i]),
+                ),
             ],
           );
         },
