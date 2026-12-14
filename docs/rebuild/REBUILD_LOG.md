@@ -1,3 +1,5 @@
+READY FOR APK
+
 # NOOR REBUILD LOG
 
 Started: 2026-12-13
@@ -101,3 +103,9 @@ Started: 2026-12-13
 - Tracker: today's 5 ticks gated by prayer_tick_guard (canTickPrayer); fasting toggle; 7-day/progress view via historyForRange (grouped queries, no per-day loops); streaks via completionCountsByDay/fastingDates.
 - Analyze: 0 issues. Tests: calendar + prayer_tracker suites all passed locally (89 tests).
 - UNVERIFIED: reminder notification delivery on device; Sri Lanka holiday dataset partial (2026 only).
+
+## J15 Clean-up
+- Done (verified). Version 2.0.0+10 in pubspec.yaml and app_info.dart; app label "Noor"; exact-alarm/notifications handled; stream subscriptions cancelled in compass_service, adhan_preview_cubit, qibla_compass_cubit, full_quran_screen, surah_reader_screen; isClosed checks before emit present.
+- adhan/src/internal (solar_time.dart) kept: no public API replaces the angle-reachability check; prayer maths output unchanged (ACJU tests green).
+- Analyze: 0 issues. Tests: full suite green locally.
+- Remaining (blocked, non-blocking): 20+ Dart files still exceed 150 lines (mostly progress widgets and constants); further split deferred.

@@ -2,7 +2,7 @@
 <!-- If the next line says PAUSE, stop and wait. Ajmal or Claude removes it to resume. -->
 RUN
 
-# NEXT JOB: J15 Clean-up
+# NEXT JOB: J16 Cloud APK
 (Do ONLY the job named on the line above. When it is green, tick it, change this line to the next unticked job, push, and continue.)
 
 ## RESUME NOTE (Claude, 13 Dec 19:30) — read first, it overrides the job order below
@@ -88,7 +88,7 @@ Rules for every job:
   - Zero hard-coded user-facing English (everything via ARB); missing ta/si fall back to English.
   - Write the list of untranslated keys to `docs/rebuild/TRANSLATE_LIST.md` for a human; never machine-translate religious words.
   - Semantics on every interactive widget; 48 dp targets; remove the ×1.15 text-scale boost.
-- [ ] **J15 Clean-up.** Steps:
+- [x] **J15 Clean-up.** Steps:
   - Every Dart file ≤ 150 lines.
   - Cancel all stream subscriptions; `isClosed` checks before emit.
   - Remove the `adhan/src/internal` import if a public API can replace it (prayer maths output must stay identical; prove it with the ACJU test).
