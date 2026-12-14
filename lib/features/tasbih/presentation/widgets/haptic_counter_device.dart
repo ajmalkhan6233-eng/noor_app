@@ -15,7 +15,6 @@
 
 import 'package:flutter/material.dart';
 
-import '../../../../core/effects/particle_burst.dart';
 import '../../../../core/utils/semantics_helpers.dart';
 import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../core/constants/app_color_tokens.dart';
@@ -39,14 +38,6 @@ class HapticCounterDevice extends StatefulWidget {
 
 class _HapticCounterDeviceState extends State<HapticCounterDevice> {
   bool _pressed = false;
-
-  @override
-  void didUpdateWidget(HapticCounterDevice oldWidget) {
-    super.didUpdateWidget(oldWidget);
-    if (widget.pulsing && !oldWidget.pulsing) {
-      ParticleBurst.play(context);
-    }
-  }
 
   @override
   Widget build(BuildContext context) {

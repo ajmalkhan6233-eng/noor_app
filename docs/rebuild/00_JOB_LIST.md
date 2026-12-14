@@ -2,7 +2,7 @@
 <!-- If the next line says PAUSE, stop and wait. Ajmal or Claude removes it to resume. -->
 RUN
 
-# NEXT JOB: J9 Tasbih
+# NEXT JOB: J10 Qibla
 (Do ONLY the job named on the line above. When it is green, tick it, change this line to the next unticked job, push, and continue.)
 
 ## RESUME NOTE (Claude, 13 Dec 19:30) — read first, it overrides the job order below
@@ -65,7 +65,7 @@ Rules for every job:
 - [x] **J8 Duas.** Steps:
   - Categories, search (the tap opens the item), bookmarks, Arabic + English + reference, from the existing JSON only.
   - Tests: counts unchanged (150 items); search tap works.
-- [ ] **J9 Tasbih.** Steps:
+- [x] **J9 Tasbih.** Steps:
   - Big tap area, count, target, haptic tick + pulse at 33/66/100, dhikr choice, reset with confirm, saved.
   - Tests for milestones and persistence.
 - [ ] **J10 Qibla.** Steps:

@@ -82,7 +82,21 @@ class _TasbihView extends StatelessWidget {
                       child: SemanticButton(
                         label: l10n.tasbihResetSemanticLabel,
                         hint: l10n.tasbihResetHint,
-                        onTap: () => context.read<TasbihCubit>().reset(),
+                        onTap: () async {
+                          final cubit = context.read<TasbihCubit>();
+                          final confirm = await showDialog<bool>(
+                            context: context,
+                            builder: (ctx) => AlertDialog(
+                              title: Text(l10n.resetLabel),
+                              content: const Text('Reset the count to zero?'),
+                              actions: [
+                                TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('Cancel')),
+                                TextButton(onPressed: () => Navigator.pop(ctx, true), child: const Text('Reset')),
+                              ],
+                            ),
+                          );
+                          if (confirm == true) cubit.reset();
+                        },
                         child: Padding(
                           padding: const EdgeInsets.symmetric(
                             horizontal: 16,

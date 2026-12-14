@@ -82,3 +82,7 @@ Started: 2026-12-13
 ## J8 Duas
 - Done. Removed StaggeredFadeIn from azkar_category_screen and azkar_bookmarks_screen; replaced GlowHeroTitle with plain Text in azkar_header; removed ParticleBurst.play + import from azkar_counter_button.
 - Analyze: 0 issues. Tests: 573 passed.
+
+## J9 Tasbih
+- Done. Removed ParticleBurst.play + import from haptic_counter_device; added reset confirmation dialog in tasbih_screen.
+- Analyze: 0 issues. Tests: 573 passed.
