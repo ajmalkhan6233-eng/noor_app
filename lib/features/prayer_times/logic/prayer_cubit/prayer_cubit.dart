@@ -11,6 +11,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../../core/location/location_service.dart';
 import '../../../settings/data/settings_repository.dart';
 import '../../data/coordinate_bounds.dart';
+import '../../data/sri_lanka_district.dart';
 import '../../data/prayer_notification_coordinator.dart';
 import '../../data/prayer_repository.dart';
 import 'notification_horizon_scheduler.dart';
@@ -56,14 +57,9 @@ class PrayerCubit extends Cubit<PrayerState> {
   /// Re-reads every setting from the DB and re-resolves location —
   /// called on first load (HomeDashboard mount) and every time the
   /// Settings screen closes, since Settings is the only place location
-  /// is ever changed now and doesn't share this cubit. Always re-runs
-  /// resolution (not just when coordinates are still unknown) so a
-  /// fresh GPS fix made in Settings takes effect immediately rather
-  /// than waiting for the next app launch. GPS-only: no district
-  /// override any more (2026-09-13, district picker removed) —
-  /// [_autoFetchLocation] is cheap to call even when a fix is already
-  /// known, since it returns the cached one instead of touching GPS
-  /// again.
+  /// is ever changed now and doesn't share this cubit. If a district
+  /// is selected in settings, use its coordinates (no GPS needed);
+  /// otherwise fall back to GPS as before.
   Future<void> loadSettings() async {
     final appSettings = await _settingsRepository.load();
     emit(
@@ -77,6 +73,21 @@ class PrayerCubit extends Cubit<PrayerState> {
         adhanReciter: appSettings.adhanReciter,
       ),
     );
+    // If a district is selected, use its coordinates (no GPS needed).
+    final district = findSriLankaDistrict(appSettings.selectedDistrict);
+    if (district != null) {
+      emit(
+        state.copyWith(
+          latitude: district.latitude,
+          longitude: district.longitude,
+          usingGps: false,
+          isResolvingLocation: false,
+          locationError: null,
+        ),
+      );
+      _recalculate();
+      return;
+    }
     await _autoFetchLocation();
   }
 
@@ -95,10 +106,10 @@ class PrayerCubit extends Cubit<PrayerState> {
   /// that never hangs — the Colombo fallback below covers the rest.
   Future<void> _autoFetchLocation() => _resolveLocation(forceFresh: false);
 
-  /// GPS-only (2026-09-13, district picker removed). When GPS genuinely
-  /// fails or permission is denied, falls back to Colombo's coordinates
-  /// rather than leaving the screen blank — [gpsFailedFallbackMessage]
-  /// tells the user why and invites them to check permissions.
+  /// GPS resolution. When GPS genuinely fails or permission is denied,
+  /// falls back to Colombo's coordinates rather than leaving the screen
+  /// blank — [gpsFailedFallbackMessage] tells the user why and invites
+  /// them to check permissions.
   Future<void> _resolveLocation({required bool forceFresh}) async {
     emit(state.copyWith(isResolvingLocation: true, locationError: null));
     final coordinates = forceFresh

@@ -95,7 +95,7 @@ void main() {
   });
 
   group('Welcome screen', () {
-    testWidgets('has one action; tapping it runs the flow once and finishes', (tester) async {
+    testWidgets('multi-step flow: language -> location -> permissions -> done', (tester) async {
       tester.view.physicalSize = const Size(360 * 3, 740 * 3);
       tester.view.devicePixelRatio = 3;
       addTearDown(tester.view.reset);
@@ -114,16 +114,79 @@ void main() {
         ),
       );
 
-      expect(find.byType(ElevatedButton), findsOneWidget);
+      // Step 0: Language — has "Not now" and "Continue"
+      expect(find.text('Not now'), findsOneWidget);
+      expect(find.text('Continue'), findsOneWidget);
+
+      await tester.tap(find.text('Continue'));
+      await tester.pumpAndSettle();
+
+      // Step 1: Location — has "Not now" and "Continue"
+      expect(find.text('Not now'), findsOneWidget);
+      expect(find.text('Continue'), findsOneWidget);
+
+      await tester.tap(find.text('Continue'));
+      await tester.pumpAndSettle();
+
+      // Step 2: Permissions — has "Not now" and "Get started"
+      expect(find.text('Not now'), findsOneWidget);
       expect(find.text('Get started'), findsOneWidget);
-      expect(find.byType(OutlinedButton), findsNothing, reason: 'no skip / not-now buttons');
 
       await tester.tap(find.text('Get started'));
+      await tester.pumpAndSettle();
+
+      // Step 3: Done — has "Done"
+      expect(find.text('Done'), findsOneWidget);
+
+      await tester.tap(find.text('Done'));
       await tester.pumpAndSettle();
 
       expect(gateway.asked, ['location', 'notifications', 'exact']);
       expect(finished, 1);
       expect(settings.current.hasSeenLocationOnboarding, isTrue);
+    });
+
+    testWidgets('Not now on language step skips to location', (tester) async {
+      await tester.pumpWidget(
+        themedApp(
+          LocationOnboardingScreen(onFinished: () {}, gateway: _FakeGateway(), settingsRepository: _MemorySettings()),
+          allThemes['Nebula']!(),
+        ),
+      );
+      await tester.tap(find.text('Not now'));
+      await tester.pumpAndSettle();
+      // Should now be on location step (has "Use GPS")
+      expect(find.text('Use GPS'), findsOneWidget);
+    });
+
+    testWidgets('Not now on location step skips to permissions', (tester) async {
+      await tester.pumpWidget(
+        themedApp(
+          LocationOnboardingScreen(onFinished: () {}, gateway: _FakeGateway(), settingsRepository: _MemorySettings()),
+          allThemes['Nebula']!(),
+        ),
+      );
+      await tester.tap(find.text('Continue'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Not now'));
+      await tester.pumpAndSettle();
+      expect(find.text('Get started'), findsOneWidget);
+    });
+
+    testWidgets('Not now on permissions step skips to done', (tester) async {
+      await tester.pumpWidget(
+        themedApp(
+          LocationOnboardingScreen(onFinished: () {}, gateway: _FakeGateway(), settingsRepository: _MemorySettings()),
+          allThemes['Nebula']!(),
+        ),
+      );
+      await tester.tap(find.text('Continue'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Continue'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Not now'));
+      await tester.pumpAndSettle();
+      expect(find.text('Done'), findsOneWidget);
     });
 
     testWidgets('a second tap while working does not ask twice', (tester) async {
@@ -134,6 +197,10 @@ void main() {
           allThemes['Nebula']!(),
         ),
       );
+      await tester.tap(find.text('Continue'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Continue'));
+      await tester.pumpAndSettle();
       await tester.tap(find.text('Get started'));
       await tester.pump();
       await tester.tap(find.byType(ElevatedButton), warnIfMissed: false);

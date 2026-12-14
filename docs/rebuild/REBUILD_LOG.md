@@ -15,6 +15,14 @@ Started: 2026-12-13
 - Deleted tests of dropped files (glass_card, parallax_layer, type_scale, status_bar_safe_area, key_screens_smoke, widget_test).
 - Commit: 065e55c. Pushed to rebuild/v2.
 
+## J4 Onboarding
+- Done. Rewrote LocationOnboardingScreen as 4-step flow: language → location (GPS or 25 districts) → permissions (location, notifications, exact alarm, each with "Not now" skip) → done.
+- Copied sri_lanka_district.dart (25 districts + findSriLankaDistrict) from worktree objective-noyce-f7cb46.
+- Modified PrayerCubit.loadSettings to check selectedDistrict first (district coords, usingGps=false), then fall back to GPS.
+- Extracted step widgets into separate files to stay under 150 lines: onboarding_step_widgets.dart, onboarding_permission_widgets.dart, onboarding_shared_widgets.dart.
+- Updated permission_flow_test.dart to match new multi-step design with "Not now" buttons.
+- Analyze: 0 issues. Tests: 573 passed.
+
 ## J3 New theme + app start
 - Done. Simple Material 3 theme (ColorScheme.fromSeed via existing tokens), system light/dark.
 - New main.dart: no VisualStyleController, safe DB open, no splash timer.

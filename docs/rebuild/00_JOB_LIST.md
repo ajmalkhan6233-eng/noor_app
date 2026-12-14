@@ -44,7 +44,7 @@ Rules for every job:
   - Native launch screen shows "Bismillah · Noor" (static).
   - Bottom bar: Home · Quran · Duas · Tasbih · More.
   - Tests: first frame has no pending timers; onboarding shows once.
-- [ ] **J4 Onboarding.** Steps:
+- [x] **J4 Onboarding.** Steps:
   - Language, then GPS or one of the 25 districts, then notifications + exact alarm + battery (each explained in one line, asked once), then done.
   - Tests for each step and for "Not now".
 - [ ] **J5 Home.** Steps:
