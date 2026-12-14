@@ -86,3 +86,8 @@ Started: 2026-12-13
 ## J9 Tasbih
 - Done. Removed ParticleBurst.play + import from haptic_counter_device; added reset confirmation dialog in tasbih_screen.
 - Analyze: 0 issues. Tests: 573 passed.
+
+## J10 Qibla
+- Done. Bearing/distance maths verified (Colombo 294.79°, Kandy 294.16°, Jaffna 291.83°). Added turn left/right guidance and ±5° alignment check. Heading filter wrap-safe (359°/1° -> ~0°).
+- Analyze: 0 issues. Tests: qibla tests passed locally.
+- UNVERIFIED: compass feel, declination on device, GPS/district fallback on phone.

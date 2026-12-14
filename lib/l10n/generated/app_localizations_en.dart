@@ -182,6 +182,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get qiblaAlignedMessage => 'Alhamdulillah — Qibla found';
 
   @override
+  String qiblaTurnLeft(Object degrees) {
+    return 'Turn left $degrees°';
+  }
+
+  @override
+  String qiblaTurnRight(Object degrees) {
+    return 'Turn right $degrees°';
+  }
+
+  @override
   String get qiblaRotateMessage => 'Rotate to find Qibla';
 
   @override

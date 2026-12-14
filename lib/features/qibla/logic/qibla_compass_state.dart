@@ -43,12 +43,12 @@ class QiblaCompassState extends Equatable {
     return AngleMath.normalise(b - h);
   }
 
-  /// Facing the Qibla to within 3 degrees.
+  /// Facing the Qibla to within 5 degrees.
   bool get aligned {
     final b = bearing;
     final h = heading;
     if (b == null || h == null || sensorUnavailable) return false;
-    return AngleMath.difference(b, h).abs() <= 3;
+    return AngleMath.difference(b, h).abs() <= 5;
   }
 
   /// Compass accuracy is poor enough to suggest the figure-8 movement.

@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../../../../core/constants/app_color_tokens.dart';
 import '../../../../core/constants/app_typography.dart';
+import '../../../../core/utils/angle_math.dart';
 import '../../../../l10n/generated/app_localizations.dart';
 import '../../logic/qibla_compass_state.dart';
 
@@ -54,6 +55,16 @@ class QiblaReadout extends StatelessWidget {
               style: AppTypography.bodyStrong(colors.accentSecondary),
             ),
           ),
+        ] else if (state.hasHeading && state.bearing != null) ...[
+          const SizedBox(height: 12),
+          Semantics(
+            liveRegion: true,
+            child: Text(
+              _turnMessage(l10n, state),
+              textAlign: TextAlign.center,
+              style: AppTypography.bodyStrong(colors.gold),
+            ),
+          ),
         ],
         if (state.sensorUnavailable) _notice(context, l10n.qiblaStaticArrowMessage),
         if (state.needsCalibration) _notice(context, l10n.qiblaFigure8Hint),
@@ -75,6 +86,15 @@ class QiblaReadout extends StatelessWidget {
           ),
       ],
     );
+  }
+
+  String _turnMessage(AppLocalizations l10n, QiblaCompassState state) {
+    final diff = AngleMath.difference(state.bearing!, state.heading!);
+    final degrees = diff.abs().round();
+    if (diff > 0) {
+      return l10n.qiblaTurnRight(degrees);
+    }
+    return l10n.qiblaTurnLeft(degrees);
   }
 
   Widget _notice(BuildContext context, String text) {

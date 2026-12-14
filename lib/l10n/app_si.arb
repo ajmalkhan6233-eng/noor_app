@@ -1,6 +1,5 @@
 {
   "@@locale": "si",
-
   "homeTab": "මුල් පිටුව",
   "moreTab": "තවත්",
   "quranTabLabel": "අල් කුර්ආන්",
@@ -15,7 +14,6 @@
   "saveLabel": "සුරකින්න",
   "closeLabel": "වසන්න",
   "closeDialogSemanticLabel": "සංවාදය වසන්න",
-
   "tasbihScreenTitle": "තස්බීහ්",
   "tasbihCounterSemanticLabel": "තස්බීහ් ගණකය",
   "tasbihResetSemanticLabel": "තස්බීහ් ගණන යළි පිහිටුවන්න",
@@ -26,7 +24,6 @@
   "dhikrSelectorSemanticLabel": "ගණන් කළ යුතු ධික්ර්",
   "currentlyCountingLabel": "දැනට ගණන් කරන්නේ {dhikr}",
   "selectDhikrHint": "ඒ වෙනුවට {dhikr} ගණන් කිරීමට දෙවරක් තට්ටු කරන්න",
-
   "prayerTimesScreenTitle": "සලාත් වේලාවන්",
   "openMonthlyTimetableSemanticLabel": "මාසික සලාත් කාල සටහන විවෘත කරන්න",
   "monthlyTimetableScreenTitle": "මාසික කාල සටහන",
@@ -50,34 +47,70 @@
   "noneSelectedLabel": "කිසිවක් තෝරාගෙන නැත",
   "enterLocationPrompt": "සලාත් වේලාවන් බැලීමට ඔබේ ස්ථානය ඇතුළත් කරන්න.",
   "activeCalculationSettingsLabel": "සක්‍රීය ගණන් කිරීමේ සැකසුම්: {text}",
-
   "qiblaScreenTitle": "කිබ්ලා",
   "qiblaNeedleSemanticLabel": "කිබ්ලා දිශා කටුව",
   "recentreCompassLabel": "දික්සූචිය නැවත මධ්‍යගත කරන්න",
   "qiblaCalibrationPromptMessage": "දික්සූචි කියවීම වත්මන් ක්‍රමාංකනය කර නැත හෝ විශ්වාසදායක නොවේ — ක්‍රමාංකනය කිරීමට ඔබේ උපකරණය අටේ හැඩැති චලනයකින් ගෙනයන්න. එතෙක් වැරදි දිශාවකට විශ්වාසයෙන් පෙන්වීම වළක්වා ගැනීමට කටුව අඳුරු කර ඇත.",
   "qiblaNoCompassMessage": "මෙම උපකරණයේ දික්සූචියක් නොමැත — කිබ්ලා දිශාව අංකයක් ලෙස පමණක් පෙන්වයි.",
   "qiblaAlignedMessage": "අල්හම්දුලිල්ලාහ් — කිබ්ලාව හමු විය",
+  "qiblaTurnLeft": "Turn left {degrees}°",
+  "qiblaTurnRight": "Turn right {degrees}°",
   "qiblaRotateMessage": "කිබ්ලාව සොයා ගැනීමට හරවන්න",
   "qiblaAlignedPillLabel": "කිබ්ලාව හරි",
   "qiblaYourLocationLabel": "ඔබේ ස්ථානය",
   "qiblaRouteCaption": "{origin} සිට කාබාව දක්වා",
-  "@qiblaRouteCaption": {"placeholders": {"origin": {"type": "String"}}},
+  "@qiblaRouteCaption": {
+    "placeholders": {
+      "origin": {
+        "type": "String"
+      }
+    }
+  },
   "qiblaFlyingLabel": "ගුවන්යානයෙන්",
   "qiblaCamelLabel": "ඔටුවෙකුගෙන්",
   "qiblaFootLabel": "පයින්",
   "qiblaHoursAbbrev": "≈ පැය {hours}",
-  "@qiblaHoursAbbrev": {"placeholders": {"hours": {"type": "int"}}},
+  "@qiblaHoursAbbrev": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
   "qiblaDaysAbbrev": "≈ දින {days}",
-  "@qiblaDaysAbbrev": {"placeholders": {"days": {"type": "int"}}},
+  "@qiblaDaysAbbrev": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
   "qiblaMonthsAbbrev": "≈ මාස {months}",
-  "@qiblaMonthsAbbrev": {"placeholders": {"months": {"type": "int"}}},
+  "@qiblaMonthsAbbrev": {
+    "placeholders": {
+      "months": {
+        "type": "int"
+      }
+    }
+  },
   "qiblaFacingReadoutLabel": "මුහුණලා ඇත්තේ",
   "qiblaBearingReadoutLabel": "කිබ්ලාව",
   "qiblaHoldLevelLabel": "සමතලව තබන්න",
   "qiblaFlatSurfaceCaption": "දුරකථනය සමතලව, ලෝහයෙන් ඈත්ව තබන්න.",
   "qiblaTravelEstimateSemanticLabel": "දළ ගමන් කාල ඇස්තමේන්තු: ගුවන්යානයෙන් පැය {hours}ක්, ඔටුවෙකුගෙන් දින {days}ක්, පයින් මාස {months}ක්",
-  "@qiblaTravelEstimateSemanticLabel": {"placeholders": {"hours": {"type": "int"}, "days": {"type": "int"}, "months": {"type": "int"}}},
-
+  "@qiblaTravelEstimateSemanticLabel": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      },
+      "months": {
+        "type": "int"
+      }
+    }
+  },
   "quranScreenTitle": "අල් කුර්ආනය",
   "bookmarksLabel": "පිටු සලකුණු",
   "quranCoverTapToBegin": "ආරම්භ කිරීමට තට්ටු කරන්න හෝ ස්වයිප් කරන්න",
@@ -94,12 +127,10 @@
   "quranVerificationFailedMessage": "කුර්ආන් පෙළ ප්‍රතිස්ථාපනය කිරීමට යෙදුම නැවත ස්ථාපනය කරන්න හෝ යාවත්කාලීන කරන්න — මෙම උපකරණයේ ඇති ගොනුව සත්‍යාපනය සමත් නොවීය.",
   "importingQuranProgressSemanticLabel": "කුර්ආන් පෙළ ආනයනය කරමින්, {percent} සියයට සම්පූර්ණයි",
   "importingQuranLabel": "කුර්ආන් පෙළ ආනයනය කරමින්…",
-
   "azkarScreenTitle": "අස්කාර්",
   "dhikrCountSemanticLabel": "මෙම ධික්ර් සඳහා ගණන: {total} න් {count}",
   "countHint": "එක් වරක් ගණන් කිරීමට දෙවරක් තට්ටු කරන්න",
   "sourceLabel": "මූලාශ්‍රය: {source}",
-
   "nextPrayerLabel": "ඊළඟ සලාතය",
   "nextPrayerAnnouncement": "ඊළඟ සලාතය: {name}, {time} ට",
   "ishaPassedAnnouncement": "ඉෂා ගෙවී ගොස් ඇත; ඊළඟ සලාතය හෙට දිනයේ ෆජ්ර් වේ",
@@ -110,7 +141,6 @@
   "editLocationNameHint": "ඔබේ ස්ථානයේ නම සංස්කරණය කිරීමට දෙවරක් තට්ටු කරන්න",
   "locationLabelSemanticValue": "ස්ථානය: {label}",
   "locationNameHint": "උදා. අම්මාන්, ජෝර්දානය",
-
   "qiblaLabel": "කිබ්ලා",
   "calendarLabel": "දින දර්ශනය",
   "calendarRemindersTitle": "මතක් කිරීම්",
@@ -120,7 +150,6 @@
   "calendarReminderDeleteHint": "මෙම මතක් කිරීම මකා දැමීමට දෙවරක් තට්ටු කරන්න",
   "zakatCalculatorLabel": "සකාත් ගණකය",
   "aboutLabel": "පිළිබඳ",
-
   "calculationSectionHeader": "ගණනය",
   "manualAdjustmentsSectionHeader": "අතින් සකස් කිරීම් (මිනිත්තු)",
   "iqamathOffsetsSectionHeader": "ඉකාමත් කාල පරතරය (අදාන් වලින් පසු මිනිත්තු)",
@@ -149,7 +178,6 @@
   "countryMalaysia": "මැලේසියාව",
   "countryUnitedKingdom": "එක්සත් රාජධානිය",
   "countryUnitedStates": "එක්සත් ජනපදය",
-
   "themeSemanticLabel": "තේමාව",
   "arabicTextSizeSemanticLabel": "අරාබි අකුරු ප්‍රමාණය",
   "hijriOffsetLabel": "හිජ්රි වෙනස",
@@ -172,7 +200,6 @@
   "aboutNoorSemanticLabel": "නූර් පිළිබඳ",
   "supportNoorTitle": "නූර්ට සහාය වන්න",
   "supportNoorMessage": "නූර් සැමවිටම අන්තර්ජාල රහිතව සහ දැන්වීම් රහිතව පවතිනු ඇත. එහි සංවර්ධනයට සහාය දැක්වීමට කැමති නම්, විස්තර ව්‍යාපෘති පිටුවේ ඇත. ජසාකල්ලාහු කයිරන්.",
-
   "appTagline": "පිරිසිදු, පෞද්ගලිකත්වයට ප්‍රමුඛත්වය දෙන, දැන්වීම් රහිත ඉස්ලාමීය උපයෝගිතා යෙදුමකි. සම්පූර්ණයෙන්ම අන්තර්ජාල රහිත: දැන්වීම් නැත, විශ්ලේෂණ නැත, දුරස්ථ දත්ත සම්ප්‍රේෂණයක් නැත.",
   "typefacesHeader": "අකුරු වර්ග",
   "fontRoleDisplay": "සංදර්ශනය — සලාත් වේලාවන්, බිස්මිල්ලාහ්, ශීර්ෂක",
@@ -187,14 +214,12 @@
   "licenceExpandHint": "විස්තීරණය කිරීමට දෙවරක් තට්ටු කරන්න",
   "licenceCollapseHint": "හකුළා දැමීමට දෙවරක් තට්ටු කරන්න",
   "packageLicenceSemanticLabel": "{package} බලපත්‍රය",
-
   "textSourcesHeader": "පෙළ මූලාශ්‍ර",
   "quranSourceAttribution": "කුර්ආන් පෙළ: Tanzil Quran Text (Uthmani, සංස්කරණය 1.0.2), ප්‍රකාශන හිමිකම © Tanzil.net, Creative Commons Attribution 3.0 යටතේ බලපත්‍රලාභී. නොවෙනස් කළ නිවැරදි පිටපතකි; සම්පූර්ණ මූලාශ්‍ර හා සත්‍යාපන විස්තර සඳහා assets/quran/README.md බලන්න.",
   "copyTanzilLinkSemanticLabel": "tanzil.net සබැඳිය පිටපත් කරන්න",
   "copyTanzilLinkHint": "Tanzil ව්‍යාපෘතියේ වෙබ් ලිපිනය පිටපත් කිරීමට දෙවරක් තට්ටු කරන්න",
   "copiedTanzilMessage": "tanzil.net පිටපත් කරන ලදී",
   "englishTranslationAttribution": "ඉංග්‍රීසි පරිවර්තනය: සහීහ් ඉන්ටනැෂනල් (උම්මු මුහම්මද්), Tanzil.net හරහා. Tanzil පරිවර්තන වාණිජ නොවන භාවිතයට පමණක් සීමා කරයි; සම්පූර්ණ මූලාශ්‍රය සහ බලපත්‍ර විස්තර සඳහා assets/quran_translations/README.md බලන්න.",
-
   "goldSilverHeader": "රත්‍රන් සහ රිදී",
   "goldGramsLabel": "රත්‍රන් (ග්‍රෑම්)",
   "goldPriceLabel": "රත්‍රන් මිල එක් ග්‍රෑමයකට (අද)",
@@ -212,10 +237,8 @@
   "nisabMetLabel": "සපුරා ඇත",
   "nisabNotMetLabel": "තවම සපුරා නැත",
   "zakatSummarySemanticLabel": "නිශ්කලංක ධනය {netWealth}. {nisabLabel} ගෙවිය යුතු සකාත්: {zakatDue}.",
-
   "previousMonthLabel": "පෙර මාසය",
   "nextMonthLabel": "ඊළඟ මාසය",
-
   "languageEnglish": "English",
   "languageTamil": "தமிழ்",
   "languageSinhala": "සිංහල",
@@ -223,7 +246,6 @@
   "switchLanguageHint": "යෙදුමේ භාෂාව මෙයට මාරු කිරීමට දෙවරක් තට්ටු කරන්න",
   "themeToggleSemanticLabel": "තේමාව",
   "themeToggleHint": "අඳුරු, ආලෝක සහ පද්ධති තේමා අතර මාරු කිරීමට දෙවරක් තට්ටු කරන්න",
-
   "pilgrimageLabel": "හජ් සහ උම්රා",
   "pilgrimageMoreRowHint": "හජ් සහ උම්රා ට්‍රැකරය විවෘත කිරීමට දෙවරක් තට්ටු කරන්න",
   "profilePickerTitle": "වන්දනාකරුවෙකු තෝරන්න",
@@ -238,8 +260,6 @@
   "createProfileButtonLabel": "පැතිකඩ සාදන්න",
   "createProfileButtonHint": "මෙම පැතිකඩ සුරැකීමට දෙවරක් තට්ටු කරන්න",
   "selectProfileHint": "{name} ලෙස ඉදිරියට යාමට දෙවරක් තට්ටු කරන්න",
-  "cancelLabel": "අවලංගු කරන්න",
-
   "sessionSetupTitle": "සැසියක් ආරම්භ කරන්න",
   "pilgrimageTypeLabel": "වර්ගය",
   "umrahLabel": "උම්රා",
@@ -252,7 +272,6 @@
   "resumeSessionMessage": "නොසම්පූර්ණ සැසියක් පවතී.",
   "resumeSessionButtonLabel": "දිගටම කරගෙන යන්න",
   "resumeSessionButtonHint": "නොසම්පූර්ණ සැසිය දිගටම කරගෙන යාමට දෙවරක් තට්ටු කරන්න",
-
   "tawafScreenTitle": "තවාෆ්",
   "tawafCounterSemanticLabel": "තවාෆ් වටය",
   "tawafIncrementHint": "වටයක් ගණන් කිරීමට දෙවරක් තට්ටු කරන්න",
@@ -266,7 +285,6 @@
   "ramalTitle": "රමල්",
   "ramalExplanation": "පිරිමින් පළමු වට තුන තුළ කෙටි පියවර වලින් වේගයෙන් ඇවිද, හතරවන වටයේ සිට සාමාන්‍ය වේගයට යති.",
   "ramalBadgeLabel": "රමල්: වේගවත් ගමන",
-
   "saiScreenTitle": "සායි",
   "saiCounterSemanticLabel": "සායි වටය",
   "saiIncrementHint": "වටයක් ගණන් කිරීමට දෙවරක් තට්ටු කරන්න",
@@ -276,7 +294,6 @@
   "saiDirectionExplanation": "සායි යනු සෆා සහ මර්වා කඳු අතර වාර හතක් ඇවිදීමයි, සෑම වටයකදීම දිශාව මාරු කරමින්.",
   "completeSessionButtonLabel": "සම්පූර්ණ කරන්න",
   "completeSessionButtonHint": "මෙම සැසිය අවසන් කිරීමට දෙවරක් තට්ටු කරන්න",
-
   "completionScreenTitle": "අල්හම්දුලිල්ලාහ්",
   "completionMessage": "ඔබගේ {type} අල්ලාහ් පිළිගනී වා.",
   "completionUmrahCountLabel": "සම්පූර්ණ කළ උම්රා: {count}",
@@ -285,7 +302,6 @@
   "doneButtonHint": "ආපසු යාමට දෙවරක් තට්ටු කරන්න",
   "ofSevenSuffix": "/ 7",
   "selectOptionHint": "තේරීමට දෙවරක් තට්ටු කරන්න",
-
   "umrahGuideLabel": "උම්රා මාර්ගෝපදේශය",
   "umrahGuideMoreRowHint": "උම්රා මාර්ගෝපදේශය විවෘත කිරීමට දෙවරක් තට්ටු කරන්න",
   "hajjGuideLabel": "හජ් මාර්ගෝපදේශය",
@@ -293,7 +309,6 @@
   "scholarConfirmationNotice": "සියලුම චාරිත්‍ර විස්තර ඔබේ විද්වතා හෝ හජ් කණ්ඩායම සමඟ තහවුරු කරගන්න.",
   "guideTextNotLoadedMessage": "සත්‍යාපිත මූලාශ්‍රයකින් මෙම මාර්ගෝපදේශ පෙළ තවම පූරණය කර නැත",
   "guideBodyEnglishOnlyNote": "සම්පූර්ණ විස්තරය දැනට ඉංග්‍රීසියෙන් පමණක් ලබාගත හැක",
-
   "umrahStep1Title": "1. ගුස්ල් සහ ඉහ්‍රාම්",
   "umrahStep2Title": "2. නියියා (චේතනාව)",
   "umrahStep3Title": "3. තල්බියා",
@@ -311,9 +326,14 @@
   "tawafDuaSectionTitle": "පාඨනය කළ යුතු දුආව",
   "saiDuaSectionTitle": "පාඨනය කළ යුතු දික්ර්",
   "reciteCountLabel": "×{count} වර පාඨනය කරන්න",
-  "@reciteCountLabel": {"placeholders": {"count": {"type": "int"}}},
+  "@reciteCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "todaysPrayersLabel": "අද සලාත්",
-
   "assalamuAlaikumGreeting": "අස්සලාමු අලෙයිකුම්",
   "dayStreakBadgeLabel": "{days} දින අඛණ්ඩතාවය",
   "goalsProgressLabel": "{completed}/{total} ඉලක්ක · {percent}%",
@@ -326,17 +346,41 @@
   "dailyGoalsSectionTitle": "අද දිනයේ අධ්‍යාත්මික ඉලක්ක",
   "noPrayerStreakMessage": "දැනට සලාත් අඛණ්ඩතාවක් නැත",
   "prayerStreakLabel": "සලාත් අඛණ්ඩතාව: දින {count}",
-  "@prayerStreakLabel": {"placeholders": {"count": {"type": "int"}}},
+  "@prayerStreakLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "fastingTodayLabel": "අද උපවාසය",
   "markFastingHint": "අද උපවාසය ලකුණු කිරීමට දෙවරක් තට්ටු කරන්න",
   "unmarkFastingHint": "අද උපවාස ලකුණ ඉවත් කිරීමට දෙවරක් තට්ටු කරන්න",
   "noFastingStreakMessage": "දැනට උපවාස අඛණ්ඩතාවක් නැත",
   "fastingStreakLabel": "උපවාස අඛණ්ඩතාව: දින {count}",
-  "@fastingStreakLabel": {"placeholders": {"count": {"type": "int"}}},
+  "@fastingStreakLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "markPrayerDoneHint": "{label} සම්පූර්ණයි ලෙස ලකුණු කිරීමට දෙවරක් තට්ටු කරන්න",
-  "@markPrayerDoneHint": {"placeholders": {"label": {"type": "String"}}},
+  "@markPrayerDoneHint": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
   "unmarkPrayerHint": "{label} ලකුණ ඉවත් කිරීමට දෙවරක් තට්ටු කරන්න",
-  "@unmarkPrayerHint": {"placeholders": {"label": {"type": "String"}}},
+  "@unmarkPrayerHint": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
   "locationSetViaGpsLabel": "ස්ථානය: වත්මන් (GPS)",
   "locationSetLabel": "ස්ථානය සකසා ඇත",
   "changeLocationSemanticLabel": "ස්ථානය වෙනස් කරන්න",

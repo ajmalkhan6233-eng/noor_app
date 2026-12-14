@@ -2,7 +2,7 @@
 <!-- If the next line says PAUSE, stop and wait. Ajmal or Claude removes it to resume. -->
 RUN
 
-# NEXT JOB: J10 Qibla
+# NEXT JOB: J11 Zakat
 (Do ONLY the job named on the line above. When it is green, tick it, change this line to the next unticked job, push, and continue.)
 
 ## RESUME NOTE (Claude, 13 Dec 19:30) — read first, it overrides the job order below
@@ -68,7 +68,7 @@ Rules for every job:
 - [x] **J9 Tasbih.** Steps:
   - Big tap area, count, target, haptic tick + pulse at 33/66/100, dhikr choice, reset with confirm, saved.
   - Tests for milestones and persistence.
-- [ ] **J10 Qibla.** Steps:
+- [x] **J10 Qibla.** Steps:
   - Degrees + an arrow via `Transform.rotate` (throttled ~15/s, unit-vector filter), "turn left/right X°", check within ±5°.
   - Calibration hint; "compass not available"; GPS timeout, then district fallback; declination channel.
   - No CustomPainter, no blur.

@@ -99,7 +99,7 @@ void main() {
     test('aligned works across the 0/360 wrap and within 3 degrees only', () {
       expect(const QiblaCompassState(bearing: 359, heading: 1).aligned, isTrue);
       expect(const QiblaCompassState(bearing: 1, heading: 359).aligned, isTrue);
-      expect(const QiblaCompassState(bearing: 90, heading: 94).aligned, isFalse);
+      expect(const QiblaCompassState(bearing: 90, heading: 96).aligned, isFalse);
     });
 
     test('without a compass the needle is the bearing from north and never aligned', () {

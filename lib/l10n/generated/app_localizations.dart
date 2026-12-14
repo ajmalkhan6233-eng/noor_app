@@ -418,6 +418,18 @@ abstract class AppLocalizations {
   /// **'Alhamdulillah — Qibla found'**
   String get qiblaAlignedMessage;
 
+  /// No description provided for @qiblaTurnLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn left {degrees}°'**
+  String qiblaTurnLeft(Object degrees);
+
+  /// No description provided for @qiblaTurnRight.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn right {degrees}°'**
+  String qiblaTurnRight(Object degrees);
+
   /// No description provided for @qiblaRotateMessage.
   ///
   /// In en, this message translates to:

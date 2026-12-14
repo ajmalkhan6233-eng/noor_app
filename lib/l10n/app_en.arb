@@ -88,6 +88,8 @@
   "qiblaCalibrationPromptMessage": "Compass reading is uncalibrated or unreliable — move your device in a figure-eight motion to calibrate. The needle is dimmed until then so it is never shown pointing confidently in a wrong direction.",
   "qiblaNoCompassMessage": "This device has no compass — showing the qibla bearing as a number only.",
   "qiblaAlignedMessage": "Alhamdulillah — Qibla found",
+  "qiblaTurnLeft": "Turn left {degrees}°",
+  "qiblaTurnRight": "Turn right {degrees}°",
   "qiblaRotateMessage": "Rotate to find Qibla",
   "qiblaAlignedPillLabel": "Qibla Aligned",
   "qiblaYourLocationLabel": "Your location",

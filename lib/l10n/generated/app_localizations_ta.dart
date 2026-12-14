@@ -187,6 +187,16 @@ class AppLocalizationsTa extends AppLocalizations {
   String get qiblaAlignedMessage => 'அல்ஹம்துலில்லாஹ் — கிப்லா கண்டறியப்பட்டது';
 
   @override
+  String qiblaTurnLeft(Object degrees) {
+    return 'Turn left $degrees°';
+  }
+
+  @override
+  String qiblaTurnRight(Object degrees) {
+    return 'Turn right $degrees°';
+  }
+
+  @override
   String get qiblaRotateMessage => 'கிப்லாவைக் கண்டறிய திருப்பவும்';
 
   @override
