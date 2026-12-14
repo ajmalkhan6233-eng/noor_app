@@ -2,7 +2,7 @@
 <!-- If the next line says PAUSE, stop and wait. Ajmal or Claude removes it to resume. -->
 RUN
 
-# NEXT JOB: J11 Zakat
+# NEXT JOB: J12 Calendar + tracker
 (Do ONLY the job named on the line above. When it is green, tick it, change this line to the next unticked job, push, and continue.)
 
 ## RESUME NOTE (Claude, 13 Dec 19:30) — read first, it overrides the job order below
@@ -73,7 +73,7 @@ Rules for every job:
   - Calibration hint; "compass not available"; GPS timeout, then district fallback; declination channel.
   - No CustomPainter, no blur.
   - Tests: Colombo 294.79°, Kandy 294.16°, Jaffna 291.83° within 0.1°; 359°/1° filter gives about 0°.
-- [ ] **J11 Zakat.** Steps:
+- [x] **J11 Zakat.** Steps:
   - Comma-safe inputs, nisab basis choice, result, rules note, missing-price heads-up.
   - Tests at and around nisab.
 - [ ] **J12 Calendar + tracker.** Steps:

@@ -91,3 +91,7 @@ Started: 2026-12-13
 - Done. Bearing/distance maths verified (Colombo 294.79°, Kandy 294.16°, Jaffna 291.83°). Added turn left/right guidance and ±5° alignment check. Heading filter wrap-safe (359°/1° -> ~0°).
 - Analyze: 0 issues. Tests: qibla tests passed locally.
 - UNVERIFIED: compass feel, declination on device, GPS/district fallback on phone.
+
+## J11 Zakat
+- Done. Comma-safe parser, nisab basis choice, result card, missing-price heads-up, remembered prices.
+- Analyze: 0 issues. Tests: zakat tests passed locally (18).
